@@ -1,7 +1,7 @@
 [
  {
   "id": "acetyl-hexapeptide-8",
-  "nome": "Acetyl Hexapeptide-8 (Argireline®)",
+  "nome": "Acetyl Hexapeptide-8",
   "mecanismo": "Peptídeo sintético de seis aminoácidos, copiado de um trecho da proteína SNAP-25, que faz parte do complexo SNARE (o mesmo alvo da toxina botulínica). Ao dificultar a montagem desse complexo, reduz a liberação do neurotransmissor que contrai o músculo e suaviza as rugas de expressão, principalmente na testa e ao redor dos olhos. No estudo original, uma emulsão com 10% reduziu a profundidade das rugas em até 30% em 30 dias; outros estudos tiveram resultados variados, e a penetração na pele é baixa. O efeito é bem mais modesto que o da toxina botulínica: funciona como complemento.",
   "incompatibilidade": "Sem incompatibilidades relevantes. Combina bem com outros peptídeos (como o Pentapeptide-18 / Leuphasyl), ácido hialurônico e niacinamida. Incorporar abaixo de 40 °C.",
   "dosagem": "2 – 10% da solução comercial (que tem só cerca de 0,05% de peptídeo puro)*",
@@ -14,7 +14,7 @@
   "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; usar com orientação médica*",
   "vegano_texto": "Sintético, mas o ativo foi testado em animais por razões de segurança*",
   "inci": "Acetyl Hexapeptide-8",
-  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. \"Argireline 10%\" no rótulo significa 10% da solução comercial, não 10% de peptídeo puro.",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. \"10%\" no rótulo costuma significar 10% da solução comercial, não 10% de peptídeo puro.",
   "n": 16
  },
  {
@@ -52,6 +52,25 @@
   "inci": "Azelaic Acid",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
   "n": 6
+ },
+ {
+  "id": "lha",
+  "nome": "Ácido Capriloil Salicílico (LHA)",
+  "mecanismo": "Derivado lipofílico do ácido salicílico, com uma cadeia de ácido graxo que torna sua penetração mais lenta e superficial. Esfolia célula a célula, com menos irritação que o ácido salicílico, e age em pH próximo ao da pele. Tem ação queratolítica, comedolítica e antibacteriana, sendo indicado para acne, poros e textura.",
+  "incompatibilidade": "Segue as mesmas precauções do ácido salicílico: evitar na mesma aplicação que outros esfoliantes fortes e retinoides, e em pessoas com alergia a salicilatos.",
+  "dosagem": "0,1 – 1%*",
+  "ph": "4,5 – 5,5*",
+  "periodo": "Ambos*",
+  "classe": [
+   "Esfoliantes",
+   "Queratolíticos",
+   "Antiacneicos"
+  ],
+  "gestantes_texto": "Evitar em peelings e grandes áreas; em baixa concentração em áreas pequenas, confirmar com o médico*",
+  "vegano_texto": "Sim (sintético)*",
+  "inci": "Capryloyl Salicylic Acid",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
+  "n": 2
  },
  {
   "id": "acido-chiquimico",
@@ -94,7 +113,7 @@
  {
   "id": "acido-diglucosil-galico",
   "nome": "Ácido Diglucosil Gálico",
-  "mecanismo": "Ácido gálico ligado a duas moléculas de glicose, obtido por biotecnologia (nome comercial Brightenyl®, da Givaudan). É estável e solúvel em água. Na pele, a microbiota e o estrato córneo liberam a enzima alfa-glicosidase, que corta a glicose e transforma parte dele em ácido gálico; as duas formas agem juntas. Inibe a tirosinase (enzima que produz melanina), ajuda a impedir a transferência de melanina, reduz radicais livres e controla a inflamação. Em estudo duplo-cego de 12 semanas com 2% da matéria-prima, uniformizou o tom e reduziu manchas, tom amarelado e vermelhidão. Indicado para manchas, tom irregular e pele opaca.",
+  "mecanismo": "Ácido gálico ligado a duas moléculas de glicose, obtido por biotecnologia. É estável e solúvel em água. Na pele, a microbiota e o estrato córneo liberam a enzima alfa-glicosidase, que corta a glicose e transforma parte dele em ácido gálico; as duas formas agem juntas. Inibe a tirosinase (enzima que produz melanina), ajuda a impedir a transferência de melanina, reduz radicais livres e controla a inflamação. Em estudo duplo-cego de 12 semanas com 2% da matéria-prima, uniformizou o tom e reduziu manchas, tom amarelado e vermelhidão. Indicado para manchas, tom irregular e pele opaca.",
   "incompatibilidade": "Sem incompatibilidades conhecidas. Combina bem com niacinamida, vitamina C, alfa-arbutina e ácido tranexâmico. Usar protetor solar durante o tratamento de manchas.",
   "dosagem": "Cerca de 2% da matéria-prima comercial (concentração usada nos estudos)*",
   "ph": "Varia conforme o fornecedor*",
@@ -459,8 +478,8 @@
  },
  {
   "id": "albizia",
-  "nome": "Albizia (Albizia julibrissin) – Prodizia®",
-  "mecanismo": "Extrato da casca da árvore-da-seda-persa (Albizia julibrissin), rico em saponinas, flavonoides, lignanas e triterpenos. É um ativo antifadiga e antiglicação (nome comercial Prodizia®, da Sederma/Croda): combate a glicação (açúcares que se ligam às proteínas da pele e a deixam opaca, sem viço e flácida) durante o dia e, à noite, ajuda a reparar as proteínas já danificadas e a equilibrar a produção de melatonina nas células, favorecendo a reparação durante o sono. Reduz a aparência de olheiras, bolsas, pele opaca e traços cansados. Também é antioxidante e anti-inflamatório. Muito usado em contorno dos olhos e produtos noturnos.",
+  "nome": "Albizia (Albizia julibrissin)",
+  "mecanismo": "Extrato da casca da árvore-da-seda-persa (Albizia julibrissin), rico em saponinas, flavonoides, lignanas e triterpenos. É um ativo antifadiga e antiglicação: combate a glicação (açúcares que se ligam às proteínas da pele e a deixam opaca, sem viço e flácida) durante o dia e, à noite, ajuda a reparar as proteínas já danificadas e a equilibrar a produção de melatonina nas células, favorecendo a reparação durante o sono. Reduz a aparência de olheiras, bolsas, pele opaca e traços cansados. Também é antioxidante e anti-inflamatório. Muito usado em contorno dos olhos e produtos noturnos.",
   "incompatibilidade": "Sem incompatibilidades relevantes. Bem tolerado, sem irritação ou sensibilização nas concentrações cosméticas. Guardar em embalagem opaca e bem fechada.",
   "dosagem": "0,5 – 5% (em geral 1 a 3%)*",
   "ph": "Varia conforme o fornecedor*",
@@ -473,7 +492,7 @@
   "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; usar com orientação médica*",
   "vegano_texto": "Sim (origem vegetal)*",
   "inci": "Albizia Julibrissin Bark Extract",
-  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Os estudos clínicos são principalmente do fabricante. A matéria-prima Prodizia® tem INCI Glycerin (and) Albizia Julibrissin Bark Extract.",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Os estudos clínicos são principalmente do fabricante. A matéria-prima comercial tem INCI Glycerin (and) Albizia Julibrissin Bark Extract.",
   "n": 1
  },
  {
@@ -530,6 +549,42 @@
   "n": 11
  },
  {
+  "id": "cystoseira-tamariscifolia",
+  "nome": "Alga Cystoseira (Cystoseira tamariscifolia)",
+  "mecanismo": "Extrato de uma alga marrom do litoral atlântico e mediterrâneo, rica em polifenóis próprios das algas marrons (florotaninos) e em meroditerpenos, compostos com ação antioxidante. É usado para uniformizar o tom: segundo o fabricante, modula os processos que influenciam a cor da pele, reduzindo a variação de tonalidade e deixando a pele mais luminosa. O mecanismo exato não é divulgado nas fichas e há poucos estudos independentes, por isso funciona melhor como coadjuvante, junto a despigmentantes com mais evidência (niacinamida, ácido tranexâmico, alfa-arbutina) e protetor solar.",
+  "incompatibilidade": "Sem incompatibilidades relevantes descritas. Usar protetor solar durante o tratamento de manchas.",
+  "dosagem": "Varia conforme o fornecedor*",
+  "ph": "Varia conforme o fornecedor*",
+  "periodo": "Ambos",
+  "classe": [
+   "Despigmentantes",
+   "Antioxidantes"
+  ],
+  "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; usar com orientação médica*",
+  "vegano_texto": "Sim (alga)*",
+  "inci": "Cystoseira Tamariscifolia Extract",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. A matéria-prima comercial tem INCI Glycerin (and) Water (and) Cystoseira Tamariscifolia Extract. Os dados de eficácia vêm do fabricante.",
+  "n": 1
+ },
+ {
+  "id": "alga-vermelha",
+  "nome": "Alga Vermelha (Chondrus crispus) – Musgo-irlandês",
+  "mecanismo": "Alga vermelha rica em carragenanas (polissacarídeos), minerais, vitaminas e antioxidantes. As carragenanas formam um filme sobre a pele que reduz a desidratação e funcionam como umectantes, mantendo a pele hidratada e macia. Tem também ação antioxidante e é usada em produtos hidratantes, nutritivos e antienvelhecimento, para suavizar linhas finas por desidratação.",
+  "incompatibilidade": "Sem incompatibilidades relevantes com outros ativos. As carragenanas podem perder viscosidade em pH muito ácido.",
+  "dosagem": "Varia conforme o fornecedor*",
+  "ph": "4,5 – 7,5*",
+  "periodo": "Ambos",
+  "classe": [
+   "Umectantes",
+   "Antioxidantes"
+  ],
+  "gestantes_texto": "Sim, em uso cosmético habitual*",
+  "vegano_texto": "Sim (origem vegetal)*",
+  "inci": "Chondrus Crispus Extract",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
+  "n": 1
+ },
+ {
   "id": "aloe-vera",
   "nome": "Aloe Vera (Babosa)",
   "mecanismo": "Gel extraído da parte interna das folhas da babosa (Aloe barbadensis), composto principalmente de água e de polissacarídeos como o acemanano, além de vitaminas, enzimas, aminoácidos, minerais e pequenas quantidades de ácido salicílico e lupeol. Hidrata, acalma e reduz a vermelhidão, tem ação anti-inflamatória, antioxidante e levemente antimicrobiana, e favorece a cicatrização (estimula a proliferação e a migração das células da pele). Muito usada em pós-sol, pós-procedimento, pele sensível e acneica.",
@@ -548,6 +603,44 @@
   "inci": "Aloe Barbadensis Leaf Juice",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Os pós concentrados (por exemplo, 200:1) entram em doses muito baixas, porque 1% do pó equivale a muito gel. Os estudos clínicos mais fortes são em cicatrização de queimaduras e feridas.",
   "n": 12
+ },
+ {
+  "id": "argan",
+  "nome": "Argan (Argania spinosa)",
+  "mecanismo": "Óleo e extrato das amêndoas da Argania spinosa, árvore do Marrocos. Contém cerca de 45% de ômega 9 (ácido oleico) e 35% de ômega 6 (ácido linoleico), além de tocoferóis (vitamina E), carotenos, esteróis, polifenóis como o ácido ferúlico e esqualeno. É emoliente e repõe lipídios da barreira; a vitamina E dá ação antioxidante. Ajuda na elasticidade e na regeneração, acalma irritações e é usado em pele madura, estrias, pele com tendência à acne (é pouco comedogênico), unhas quebradiças e cabelos (fortalece os fios, sela pontas e reduz o frizz).",
+  "incompatibilidade": "Sem incompatibilidades relevantes com outros ativos. Como todo óleo rico em ômegas, oxida com luz, ar e calor: preferir embalagens opacas.",
+  "dosagem": "1 – 100%* (pode ser usado puro)",
+  "ph": "Não se aplica ao óleo puro*",
+  "periodo": "Ambos",
+  "classe": [
+   "Emolientes",
+   "Antioxidantes",
+   "Reparadores de barreira"
+  ],
+  "gestantes_texto": "Sim, em uso cosmético habitual*",
+  "vegano_texto": "Sim (origem vegetal)*",
+  "inci": "Argania Spinosa Kernel Oil",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
+  "n": 3
+ },
+ {
+  "id": "aroeira",
+  "nome": "Aroeira (Schinus terebinthifolius)",
+  "mecanismo": "Extrato das folhas da aroeira-vermelha, planta brasileira. As folhas contêm flavonoides, antocianidinas, triterpenos, beta-sitosterol e óleo essencial (cerca de 0,5%). Tem ação antimicrobiana, anti-inflamatória e adstringente, e é indicada como coadjuvante no tratamento de pele com acne, seborreia e caspa.",
+  "incompatibilidade": "Sem incompatibilidades relevantes com outros ativos. Por ser da mesma família do cajueiro e da mangueira, pode irritar pessoas sensíveis a essas plantas.",
+  "dosagem": "Varia conforme o fornecedor*",
+  "ph": "4,5 – 7,0*",
+  "periodo": "Ambos",
+  "classe": [
+   "Antimicrobianos",
+   "Anti-inflamatórios",
+   "Seborreguladores"
+  ],
+  "gestantes_texto": "Sim, em uso cosmético habitual*",
+  "vegano_texto": "Sim (origem vegetal)*",
+  "inci": "Schinus Terebinthifolius Leaf Extract",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
+  "n": 0
  },
  {
   "id": "astaxantina",
@@ -624,25 +717,6 @@
   "n": 5
  },
  {
-  "id": "bellis-perennis",
-  "nome": "Margarida (Bellis perennis) – Belides™",
-  "mecanismo": "Extrato aquoso das flores da margarida (Bellis perennis), comercializado como Belides™ (CLR Berlin). Rico em saponinas triterpênicas, flavonoides, antocianinas e polissacarídeos. Tem ação clareadora (reduz a produção e a transferência de melanina, com inibição apenas fraca da tirosinase, por isso é suave), antioxidante estável e calmante. Em laboratório, protegeu células da pele contra danos da radiação UVA. Indicado para manchas, tom irregular e pele opaca, inclusive em peles sensíveis, e costuma ser combinado a outros clareadores (alcaçuz, emblica).",
-  "incompatibilidade": "Sem incompatibilidades relevantes. Bem tolerado: em testes não foi irritante nem sensibilizante. Pessoas alérgicas a plantas da família das margaridas (Asteraceae, como camomila e arnica) podem reagir. Usar protetor solar durante o tratamento de manchas.",
-  "dosagem": "2 – 5% (faixa da Tulípia); testado até 10% sem irritação*",
-  "ph": "Varia conforme o fornecedor*",
-  "periodo": "Ambos",
-  "classe": [
-   "Despigmentantes",
-   "Antioxidantes",
-   "Calmantes"
-  ],
-  "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; usar com orientação médica*",
-  "vegano_texto": "Sim (origem vegetal)*",
-  "inci": "Bellis Perennis Flower Extract",
-  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Os estudos publicados ainda são poucos, a maioria de laboratório e do fabricante.",
-  "n": 1
- },
- {
   "id": "beta-glucana",
   "nome": "Beta-Glucana",
   "mecanismo": "Polissacarídeo que forma um filme hidratante na superfície da pele e tem forte ação umectante. Interage com receptores das células de defesa da pele (como a Dectina-1), modulando a resposta imune: acalma, reduz a vermelhidão e favorece a reparação. Muito usada em peles sensíveis, pós-procedimento e como alternativa calmante em rotinas com ativos irritantes.",
@@ -680,25 +754,6 @@
   "n": 8
  },
  {
-  "id": "bioecolia",
-  "nome": "Oligossacarídeo de Alfa-Glucana (Bioecolia®)",
-  "mecanismo": "Prebiótico: um açúcar de cadeia curta, obtido a partir de maltodextrina e sacarose por via enzimática, que serve de alimento seletivo para as bactérias boas da pele (como o Staphylococcus epidermidis) e desfavorece as que causam problemas (como o Staphylococcus aureus). Assim ajuda a equilibrar a microbiota, o que contribui para uma barreira mais forte, menos sensibilidade e menos tendência a irritações, coceira e acne. Em estudo clínico no rosto, a proporção de S. epidermidis tendeu a aumentar e a de S. aureus tendeu a diminuir com o uso. Indicado para pele sensível, atópica, acneica, desequilibrada e após uso de antibióticos ou procedimentos.",
-  "incompatibilidade": "Sem incompatibilidades relevantes. Muito bem tolerado, inclusive em pele sensível e infantil. Combina bem com probióticos, pós-bióticos, niacinamida e reparadores de barreira.",
-  "dosagem": "1 – 4%*",
-  "ph": "Varia conforme o fornecedor*",
-  "periodo": "Ambos",
-  "classe": [
-   "Reparadores de barreira",
-   "Calmantes",
-   "Umectantes"
-  ],
-  "gestantes_texto": "Sim, sem restrição conhecida em uso cosmético*",
-  "vegano_texto": "Sim (obtido por biotecnologia a partir de açúcares)*",
-  "inci": "Alpha-Glucan Oligosaccharide",
-  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Não confundir com beta-glucana, que tem ficha própria e outra ação (calmante e cicatrizante). Os estudos clínicos com desfechos de pele (acne, dermatite) ainda são poucos.",
-  "n": 11
- },
- {
   "id": "bisabolol",
   "nome": "Bisabolol",
   "mecanismo": "Álcool sesquiterpênico com ação anti-inflamatória e calmante: reduz a liberação de mediadores inflamatórios e alivia vermelhidão, ardor e irritação. Favorece a cicatrização, tem leve ação antimicrobiana e facilita a penetração de outros ativos. É muito usado em peles sensíveis, no pós-procedimento e em fórmulas com ácidos ou retinoides, para reduzir a irritação.",
@@ -718,23 +773,22 @@
   "n": 25
  },
  {
-  "id": "cafe-coffea-arabica",
-  "nome": "Extrato de Café (Coffea arabica) – CoffeeSkin®",
-  "mecanismo": "Extrato do grão de café (Coffea arabica), rico em ácido clorogênico, ácido cafeico, taninos e outros polifenóis, além de cafeína. Tem ação antioxidante e protege as células contra danos da radiação UV e da poluição. A cafeína tem efeito descongestionante e vasoconstritor, que ajuda a reduzir inchaço, bolsas e vermelhidão. No CoffeeSkin®, o extrato vem combinado com succinil rutina (flavonoide que fortalece os capilares), silício orgânico com cafeína e carcinina (antioxidante que protege contra a glicação). Segundo o fabricante, o complexo acalma a pele sensível ou reativa e a pele fragilizada por peeling, laser ou cirurgia. Indicado para área dos olhos (bolsas e inchaço), cuidados diários com fotoprotetor, cremes noturnos, máscaras e séruns revitalizantes e pós-procedimento.",
-  "incompatibilidade": "Sem incompatibilidades relevantes. Bem tolerado. O extrato escurece e pode oxidar com luz e ar; preferir embalagem opaca.",
-  "dosagem": "3 – 8% do CoffeeSkin® (faixa da Tulípia)*",
-  "ph": "Varia conforme o fornecedor*",
-  "periodo": "Ambos",
+  "id": "bromelina",
+  "nome": "Bromelina (Abacaxi – Ananas comosus)",
+  "mecanismo": "Conjunto de enzimas proteolíticas do abacaxi (Ananas comosus), que quebram as ligações entre as proteínas que unem as células mortas da superfície. Faz uma esfoliação enzimática suave, remove impurezas, uniformiza o tom e melhora a textura, sem o atrito dos esfoliantes físicos. Também é descrita como anti-inflamatória e calmante, e é usada em produtos para acne, linhas finas, pele seca e pós-procedimento. Os extratos do fruto têm bem menos enzima que a bromelina isolada.",
+  "incompatibilidade": "Enzimas perdem a atividade com calor (acima de cerca de 60 °C), pH extremo, álcool em alta concentração e alguns conservantes. Evitar na mesma aplicação com ácidos esfoliantes ou retinoides em pele sensível, pelo risco de irritação. Pessoas alérgicas a abacaxi devem evitar.",
+  "dosagem": "Varia conforme o fornecedor*",
+  "ph": "5,0 – 7,0* (faixa em que a enzima é mais ativa)",
+  "periodo": "Ambos (de preferência à noite, 1 a 3 vezes por semana como esfoliante)*",
   "classe": [
-   "Antioxidantes",
-   "Calmantes",
-   "Vasoprotetores"
+   "Esfoliantes",
+   "Anti-inflamatórios"
   ],
-  "gestantes_texto": "Sim, sem restrição conhecida em uso cosmético*",
+  "gestantes_texto": "Sim, em uso cosmético habitual*",
   "vegano_texto": "Sim (origem vegetal)*",
-  "inci": "Coffea Arabica (Coffee) Seed Extract",
-  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. A matéria-prima CoffeeSkin® tem INCI Coffea Arabica (Coffee) Seed Extract (and) Succinyl Rutin (and) Siloxanetriol Alginate (and) Caffeine (and) Butylene Glycol (and) Decarboxy Carnosine HCl. A Tulípia descreve o ativo como derivado da casca do café, mas o INCI indica o grão (semente).",
-  "n": 2
+  "inci": "Bromelain",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Como toda esfoliação, mesmo a enzimática pode sensibilizar peles muito reativas: fazer teste antes.",
+  "n": 0
  },
  {
   "id": "cafeina",
@@ -755,22 +809,41 @@
   "n": 10
  },
  {
-  "id": "calcium-pca",
-  "nome": "PCA de Cálcio (Calcium PCA) – Calcidone®",
-  "mecanismo": "Sal de cálcio do ácido L-pirrolidona carboxílico (L-PCA), obtido pela ciclização do ácido glutâmico. O PCA já existe naturalmente na pele, como parte do fator de hidratação natural (NMF), por isso o ativo também ajuda a segurar água no estrato córneo. Comercializado como Calcidone®, entrega cálcio à epiderme, onde ele funciona como mensageiro que sinaliza às células: estimula a diferenciação dos queratinócitos e a produção dos lipídios da barreira, principalmente as ceramidas. Segundo o fabricante, também inibe a MMP-1, enzima que degrada o colágeno, ajudando a preservar a firmeza e a estrutura da derme. Indicado para pele fragilizada, sensibilizada ou com barreira comprometida e para produtos de firmeza, em cremes, loções e séruns.",
-  "incompatibilidade": "Incompatível com carbômeros e acrilatos: o cálcio pode quebrar a viscosidade desses géis. Bem tolerado, sem irritação relevante descrita.",
-  "dosagem": "0,5 – 3% (faixa da Tulípia)*",
-  "ph": "Varia conforme o fornecedor*",
+  "id": "calendula",
+  "nome": "Calêndula (Calendula officinalis)",
+  "mecanismo": "Extrato das flores de calêndula, rico em flavonoides, triterpenos (como o faradiol), carotenoides e saponinas. É calmante, anti-inflamatória e cicatrizante, ajuda a proteger e restaurar os tecidos, amacia, refresca e tem ação antisséptica e bactericida, o que a torna útil também na pele com acne. Indicada para peles sensíveis e delicadas, pós-sol, pós-barba e pós-procedimento, em cremes, loções, tônicos, géis, sabonetes, máscaras e protetores solares.",
+  "incompatibilidade": "Sem incompatibilidades relevantes com outros ativos. Pessoas alérgicas a plantas da família das margaridas (Asteraceae, como camomila e arnica) podem reagir.",
+  "dosagem": "Varia conforme o fornecedor*",
+  "ph": "4,5 – 7,0*",
   "periodo": "Ambos",
   "classe": [
-   "Reparadores de barreira",
-   "Firmadores",
-   "Umectantes"
+   "Calmantes",
+   "Cicatrizantes",
+   "Anti-inflamatórios"
   ],
-  "gestantes_texto": "Sim, sem restrição conhecida em uso cosmético*",
-  "vegano_texto": "Sim (obtido por síntese a partir do ácido glutâmico)*",
-  "inci": "Calcium PCA",
-  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Os dados de eficácia vêm principalmente do fabricante.",
+  "gestantes_texto": "Sim, em uso cosmético habitual*",
+  "vegano_texto": "Sim (origem vegetal)*",
+  "inci": "Calendula Officinalis Flower Extract",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
+  "n": 1
+ },
+ {
+  "id": "camomila",
+  "nome": "Camomila (Chamomilla recutita)",
+  "mecanismo": "Extrato das flores de camomila, com flavonoides (como a apigenina), mucilagens que ajudam a reter água e os compostos do óleo essencial, como o bisabolol e o camazuleno (origem do azuleno). É calmante e anti-inflamatória, alivia a irritação e traz conforto à pele sensível; também é emoliente, protetora, refrescante, suavizante, antioxidante, cicatrizante e levemente antisséptica. Indicada para peles secas, sensíveis e irritadas, pós-sol e pós-procedimento.",
+  "incompatibilidade": "Sem incompatibilidades relevantes com outros ativos. Pessoas alérgicas a plantas da família das margaridas (Asteraceae, como calêndula e arnica) podem reagir; os óleos essenciais de camomila sensibilizam mais que o extrato.",
+  "dosagem": "Varia conforme o fornecedor*",
+  "ph": "4,5 – 7,0*",
+  "periodo": "Ambos",
+  "classe": [
+   "Calmantes",
+   "Anti-inflamatórios",
+   "Antioxidantes"
+  ],
+  "gestantes_texto": "Sim, em uso cosmético habitual (evitar o óleo essencial puro)*",
+  "vegano_texto": "Sim (origem vegetal)*",
+  "inci": "Chamomilla Recutita (Matricaria) Flower Extract",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
   "n": 0
  },
  {
@@ -795,9 +868,9 @@
  {
   "id": "carbonato-de-calcio",
   "nome": "Carbonato de Cálcio (Calcium Carbonate)",
-  "mecanismo": "Mineral em pó (o mesmo do calcário e das conchas), praticamente insolúvel em água. Em cosméticos funciona sobretudo como esfoliante físico suave: as partículas removem células mortas e impurezas e deixam a textura mais uniforme. Também é absorvente de oleosidade, opacificante e ajusta o pH, por isso aparece em máscaras, esfoliantes, pós, cremes dentais e produtos de maquiagem. A Tulípia o descreve como ativador enzimático de vias metabólicas, mas essa é uma função do cálcio na célula, e o carbonato quase não libera cálcio na pele. Para entregar cálcio à epiderme, o ativo indicado é o PCA de cálcio (Calcidone®).",
+  "mecanismo": "Mineral em pó (o mesmo do calcário e das conchas), praticamente insolúvel em água. Em cosméticos funciona sobretudo como esfoliante físico suave: as partículas removem células mortas e impurezas e deixam a textura mais uniforme. Também é absorvente de oleosidade, opacificante e ajusta o pH, por isso aparece em máscaras, esfoliantes, pós, cremes dentais e produtos de maquiagem. Às vezes é descrito como ativador enzimático de vias metabólicas, mas essa é uma função do cálcio na célula, e o carbonato quase não libera cálcio na pele. Para entregar cálcio à epiderme, o ativo indicado é o PCA de cálcio. Também existe na forma de esferas vulcânicas: carbonato de cálcio natural, da erosão de regiões vulcânicas da Polinésia, usado como esfoliante físico suave em loções, cremes, géis e sabonetes faciais e corporais.",
   "incompatibilidade": "Reage com ácidos (libera gás carbônico e neutraliza o ácido), por isso não combina com fórmulas ácidas, como as de AHA. Pode ser abrasivo se as partículas forem grandes; evitar esfregar com força em pele sensível ou com acne inflamada.",
-  "dosagem": "Varia conforme a função na fórmula*",
+  "dosagem": "Como esfoliante, 5 – 10%*; em outras funções, varia conforme a fórmula*",
   "ph": "Varia conforme o fornecedor*",
   "periodo": "Ambos",
   "classe": [
@@ -921,7 +994,7 @@
  {
   "id": "colageno",
   "nome": "Colágeno (Collagen) e Colágeno Hidrolisado",
-  "mecanismo": "O colágeno é a principal proteína estrutural da derme: suas fibras dão resistência e firmeza à pele, e a produção cai com a idade. Em cosméticos, porém, ele não repõe o colágeno da pele: a molécula inteira é grande demais para atravessar o estrato córneo. Na superfície, forma um filme que segura água e deixa a pele mais macia e lisa, com efeito hidratante e de preenchimento temporário de linhas finas por desidratação. O colágeno hidrolisado é quebrado em peptídeos e aminoácidos menores (ricos em glicina, prolina e hidroxiprolina), que hidratam melhor as camadas superficiais e têm ação umectante. Para estimular a produção do próprio colágeno, os ativos com evidência são outros, como retinoides, vitamina C e peptídeos sinalizadores. Em suplementos orais o cenário é diferente, e existem estudos de melhora da elasticidade e da hidratação. Um exemplo de matéria-prima é o Collyss®, colágeno marinho tipo I hidrolisado, desodorizado, com cerca de 90% de peptídeos de colágeno e 7% de hidroxiprolina e peso molecular abaixo de 2000 daltons; o fabricante afirma que estimula a síntese de colágeno e recomenda 10%, mas os dados são do próprio fornecedor.",
+  "mecanismo": "O colágeno é a principal proteína estrutural da derme: suas fibras dão resistência e firmeza à pele, e a produção cai com a idade. Em cosméticos, porém, ele não repõe o colágeno da pele: a molécula inteira é grande demais para atravessar o estrato córneo. Na superfície, forma um filme que segura água e deixa a pele mais macia e lisa, com efeito hidratante e de preenchimento temporário de linhas finas por desidratação. O colágeno hidrolisado é quebrado em peptídeos e aminoácidos menores (ricos em glicina, prolina e hidroxiprolina), que hidratam melhor as camadas superficiais e têm ação umectante. Para estimular a produção do próprio colágeno, os ativos com evidência são outros, como retinoides, vitamina C e peptídeos sinalizadores. Em suplementos orais o cenário é diferente, e existem estudos de melhora da elasticidade e da hidratação. Um exemplo de matéria-prima é o colágeno marinho tipo I hidrolisado, desodorizado, com cerca de 90% de peptídeos de colágeno e 7% de hidroxiprolina e peso molecular abaixo de 2000 daltons; o fabricante afirma que estimula a síntese de colágeno e recomenda 10%, mas os dados são do próprio fornecedor.",
   "incompatibilidade": "Sem incompatibilidades relevantes. Pode precipitar com taninos e com tensoativos aniônicos fortes. A origem animal (bovina, suína ou marinha) importa para quem é vegana ou tem restrição religiosa, e o marinho pode ser um problema em alergia a peixe.",
   "dosagem": "Em geral 0,5 – 5% (colágeno marinho hidrolisado até 10%)*",
   "ph": "4,0 – 7,0*",
@@ -941,7 +1014,7 @@
   "nome": "Cristais de Quartzo (Silica)",
   "mecanismo": "Partículas de quartzo moído (sílica cristalina, um mineral) usadas como esfoliante físico: ao massagear, removem células mortas e impurezas, deixam a textura mais lisa e a pele com mais brilho, e a fricção aumenta a circulação local na hora. Aparecem em peelings abrasivos (o chamado \"peeling de cristal\"), gommages, esfoliantes faciais e corporais, máscaras e sabonetes. A intensidade depende do tamanho e do formato das partículas: grânulos maiores ou com arestas são mais agressivos. Apesar de alguns fornecedores o chamarem de \"orgânico\" ou falarem em \"energia dos cristais\", é um mineral inorgânico e a ação é apenas mecânica.",
   "incompatibilidade": "Não usar em acne inflamada, rosácea, pele sensibilizada, feridas ou logo após procedimentos. Evitar junto com ácidos, retinoides ou outros esfoliantes na mesma sessão domiciliar. Na manipulação do pó, evitar inalar (a poeira de sílica cristalina faz mal aos pulmões).",
-  "dosagem": "2 – 10% (faixa da Tulípia)*",
+  "dosagem": "2 – 10%*",
   "ph": "Não se aplica (pó insolúvel)*",
   "periodo": "Ambos",
   "classe": [
@@ -952,24 +1025,6 @@
   "inci": "Silica",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. O nome Silica no rótulo quase sempre é sílica amorfa em pó, usada para matificar e dar textura, e não esfoliante. Por isso esta ficha não busca produtos pelo INCI: só aparecem os produtos ligados manualmente.",
   "n": 0
- },
- {
-  "id": "cystoseira-tamariscifolia",
-  "nome": "Alga Cystoseira (Cystoseira tamariscifolia) – Cybright®",
-  "mecanismo": "Extrato de uma alga marrom do litoral atlântico e mediterrâneo, rica em polifenóis próprios das algas marrons (florotaninos) e em meroditerpenos, compostos com ação antioxidante. É vendido como Cybright®, um ativo para uniformizar o tom: segundo o fabricante, modula os processos que influenciam a cor da pele, reduzindo a variação de tonalidade e deixando a pele mais luminosa. O mecanismo exato não é divulgado nas fichas e há poucos estudos independentes, por isso funciona melhor como coadjuvante, junto a despigmentantes com mais evidência (niacinamida, ácido tranexâmico, alfa-arbutina) e protetor solar.",
-  "incompatibilidade": "Sem incompatibilidades relevantes descritas. Usar protetor solar durante o tratamento de manchas.",
-  "dosagem": "Varia conforme o fornecedor*",
-  "ph": "Varia conforme o fornecedor*",
-  "periodo": "Ambos",
-  "classe": [
-   "Despigmentantes",
-   "Antioxidantes"
-  ],
-  "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; usar com orientação médica*",
-  "vegano_texto": "Sim (alga)*",
-  "inci": "Cystoseira Tamariscifolia Extract",
-  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. A matéria-prima Cybright® tem INCI Glycerin (and) Water (and) Cystoseira Tamariscifolia Extract. Os dados de eficácia vêm do fabricante.",
-  "n": 1
  },
  {
   "id": "dimeticona",
@@ -995,7 +1050,7 @@
   "nome": "DMAE (Dimetilaminoetanol)",
   "mecanismo": "Análogo da colina, presente em pequena quantidade no organismo e em peixes como a sardinha e a anchova. É usado como ativo tensor e firmador: aplicado na pele, dá um efeito de \"lifting\" visível em poucos minutos, que deixa a pele mais firme e suaviza linhas finas, e com o uso contínuo melhora a aparência de flacidez leve, inclusive no contorno dos olhos e nos lábios. Também tem ação antioxidante (captura o radical hidroxila) e é higroscópico, o que ajuda na hidratação. A explicação clássica é que ele aumentaria a acetilcolina e, com isso, o tônus da pele, mas esse mecanismo não foi comprovado. Há um estudo clínico controlado com gel a 3% mostrando melhora de linhas finas e firmeza em 16 semanas; por outro lado, estudos em laboratório mostraram que concentrações altas podem prejudicar fibroblastos, por isso a segurança no uso prolongado ainda é discutida. Costuma ser associado ao ácido alfa-lipoico e à vitamina C.",
   "incompatibilidade": "Pode causar ardor ou vermelhidão passageiros, principalmente em pele sensível e perto dos olhos. Na forma livre, eleva o pH da fórmula e pode desestabilizar ativos ácidos. Evitar concentrações altas por tempo prolongado até haver mais dados de segurança.",
-  "dosagem": "3 – 10% (faixa da Tulípia; o estudo clínico usou 3%)*",
+  "dosagem": "3 – 10% (o estudo clínico usou 3%)*",
   "ph": "O DMAE livre é alcalino; nas fórmulas é usado como sal (bitartarato) ou neutralizado, em geral pH 5,0 – 7,0*",
   "periodo": "Ambos",
   "classe": [
@@ -1102,7 +1157,7 @@
  },
  {
   "id": "epilobium-angustifolium",
-  "nome": "Epilóbio (Epilobium angustifolium) – Canadian Willowherb™",
+  "nome": "Epilóbio (Epilobium angustifolium)",
   "mecanismo": "Extrato das flores, folhas e caules do epilóbio (Epilobium angustifolium, conhecido em inglês como fireweed ou willowherb), planta nativa do Canadá. É rico em polifenóis, principalmente o tanino oenoteína B, e em flavonoides. Tem ação calmante e anti-inflamatória: alivia a sensação de desconforto, a vermelhidão e a irritação e ajuda a manter a integridade da barreira cutânea. Na literatura também é descrito com ação antibacteriana contra a bactéria da acne e inibição da 5-alfa-redutase, enzima ligada à produção de sebo, por isso aparece em fórmulas para pele oleosa e acneica. Indicado para pele sensível, reativa e acneica, inclusive junto a ativos que podem irritar.",
   "incompatibilidade": "Sem incompatibilidades relevantes. Bem tolerado, inclusive em pele sensível.",
   "dosagem": "Varia conforme o fornecedor*",
@@ -1116,13 +1171,32 @@
   "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; usar com orientação médica*",
   "vegano_texto": "Sim (origem vegetal)*",
   "inci": "Epilobium Angustifolium Flower/Leaf/Stem Extract",
-  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. A matéria-prima Canadian Willowherb™ 5C tem INCI Glycerin (and) Water (and) Epilobium Angustifolium Flower/Leaf/Stem Extract. Os estudos publicados são poucos, a maioria de laboratório e do fabricante.",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. A matéria-prima comercial tem INCI Glycerin (and) Water (and) Epilobium Angustifolium Flower/Leaf/Stem Extract. Os estudos publicados são poucos, a maioria de laboratório e do fabricante.",
+  "n": 0
+ },
+ {
+  "id": "epilobium-fleischeri",
+  "nome": "Epilóbio-dos-Alpes (Epilobium fleischeri)",
+  "mecanismo": "Extrato de uma espécie rara de epilóbio dos Alpes, padronizado em flavonoides (principalmente miricitrina). É um senolítico: elimina de forma seletiva, por apoptose, os fibroblastos senescentes (as \"células zumbis\"), que já não produzem colágeno nem elastina e liberam sinais inflamatórios (SASP, como IL-1 e metaloproteinases). Com isso, abre espaço para células ativas e ajuda na firmeza, na sustentação e nas rugas, inclusive ao redor dos olhos. Segundo o fabricante, ex vivo reduziu em 46% o marcador de senescência p21 e em 62% a IL-1, aumentou em 44% o colágeno tipo I e melhorou em 22% a ondulação da junção dermoepidérmica; in vitro, potencializou em 54% a síntese de colágeno estimulada pelo retinol.",
+  "incompatibilidade": "Sem incompatibilidades relevantes informadas. Segundo o fabricante, tem efeito sinérgico com o retinol na produção de colágeno.",
+  "dosagem": "1 – 3%*",
+  "ph": "Compatível com fórmulas levemente ácidas (a matéria-prima contém ácido cítrico)*",
+  "periodo": "Ambos",
+  "classe": [
+   "Firmadores",
+   "Regeneradores",
+   "Anti-inflamatórios"
+  ],
+  "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; usar com orientação médica*",
+  "vegano_texto": "Sim (origem vegetal)*",
+  "inci": "Epilobium Fleischeri Leaf/Stem Extract",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Os números de eficácia vêm do fabricante, em testes de laboratório (in vitro e ex vivo).",
   "n": 0
  },
  {
   "id": "esqualano",
   "nome": "Esqualano",
-  "mecanismo": "Hidrocarboneto saturado derivado do esqualeno, um dos lipídios naturais do sebo. É um emoliente leve, que repõe o filme lipídico da superfície, reduz a perda de água e deixa a pele macia sem sensação oleosa. Por ser saturado, é muito estável à oxidação e é considerado não comedogênico, adequado para a maioria dos tipos de pele.",
+  "mecanismo": "Hidrocarboneto saturado derivado do esqualeno, um dos lipídios naturais do sebo. É um emoliente leve, que repõe o filme lipídico da superfície, reduz a perda de água e deixa a pele macia sem sensação oleosa. Por ser saturado, é muito estável à oxidação e é considerado não comedogênico, adequado para a maioria dos tipos de pele. O esqualano vegetal é obtido de óleo de oliva, farelo de arroz ou cana-de-açúcar. É compatível com ácido salicílico, vitaminas C e E e retinol, e indicado também para peles irritadas ou sensíveis.",
   "incompatibilidade": "Não apresenta incompatibilidades relevantes. Diferente do esqualeno, não oxida com facilidade.",
   "dosagem": "1 – 10%* em fórmulas (pode ser usado puro)",
   "ph": "Não se aplica (óleo); estável em ampla faixa",
@@ -1132,7 +1206,7 @@
    "Oclusivos"
   ],
   "gestantes_texto": "Sim, em uso cosmético habitual*",
-  "vegano_texto": "Sim, quando de origem vegetal (oliva ou cana-de-açúcar); o de fígado de tubarão não é*",
+  "vegano_texto": "Sim, quando de origem vegetal (oliva, farelo de arroz ou cana-de-açúcar); o de fígado de tubarão não é*",
   "inci": "Squalane",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
   "n": 18
@@ -1160,7 +1234,7 @@
  {
   "id": "ext-glic-aveia",
   "nome": "Ext. Glic. Aveia",
-  "mecanismo": "Extrato do grão de aveia com ação calmante, hidratante e emoliente. Contém avenantramidas e beta-glucana em menor quantidade que a aveia coloidal, e ajuda a reduzir a irritação e a sensação de desconforto em peles sensíveis.",
+  "mecanismo": "Extrato do grão de aveia com ação calmante, hidratante e emoliente. Contém avenantramidas e beta-glucana em menor quantidade que a aveia coloidal, e ajuda a reduzir a irritação e a sensação de desconforto em peles sensíveis. É fonte de aminoácidos que compõem o fator de hidratação natural (NMF) da pele: amacia, melhora a textura e traz conforto, principalmente em peles sensibilizadas.",
   "incompatibilidade": "Não apresenta incompatibilidades relevantes. Pessoas com alergia à aveia devem evitar. Extratos em propilenoglicol podem irritar peles muito sensíveis.",
   "dosagem": "2 – 5%*",
   "ph": "4,0 – 7,0*",
@@ -1177,7 +1251,7 @@
  {
   "id": "extrato-acerola",
   "nome": "Extrato de Acerola",
-  "mecanismo": "Extrato rico em vitamina C natural (ácido ascórbico), polifenóis, antocianinas e carotenoides. Tem ação antioxidante, neutralizando radicais livres gerados pela radiação UV e pela poluição, e contribui para o viço e a uniformização do tom. A quantidade de vitamina C que chega ao produto final costuma ser baixa e instável, por isso o efeito é mais suave que o de um sérum de vitamina C.",
+  "mecanismo": "Extrato rico em vitamina C natural (ácido ascórbico), polifenóis, antocianinas e carotenoides. Tem ação antioxidante, neutralizando radicais livres gerados pela radiação UV e pela poluição, e contribui para o viço e a uniformização do tom. A quantidade de vitamina C que chega ao produto final costuma ser baixa e instável, por isso o efeito é mais suave que o de um sérum de vitamina C. Também é descrito como adstringente, dermoprotetor, remineralizante, hidratante e condicionante.",
   "incompatibilidade": "Não apresenta incompatibilidades relevantes. A vitamina C natural do extrato oxida com luz, ar e calor, o que pode escurecer a fórmula.",
   "dosagem": "0,5 – 5%* (varia conforme a padronização do extrato em vitamina C)",
   "ph": "3,5 – 6,0*",
@@ -1209,6 +1283,79 @@
   "inci": "Glycyrrhiza Glabra Root Extract",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
   "n": 7
+ },
+ {
+  "id": "cacau",
+  "nome": "Extrato de Cacau (Theobroma cacao)",
+  "mecanismo": "Extrato do fruto e da semente do cacau, com metilxantinas (teobromina e cafeína), polifenóis e taninos, minerais (cálcio, magnésio e potássio), glicose, ácido oxálico e vitaminas. Tem ação antioxidante contra os radicais livres, ajudando a prevenir o envelhecimento precoce. A teobromina atua na permeabilidade dos capilares e na microcirculação, por isso o extrato é usado em produtos para celulite, olheiras e pernas cansadas; no couro cabeludo, ativa a circulação. Também nutre pele e cabelos.",
+  "incompatibilidade": "Sem incompatibilidades relevantes com outros ativos.",
+  "dosagem": "2 – 5%* em emulsões e géis; 1 – 5% em xampus, condicionadores e sabonetes",
+  "ph": "4,5 – 7,0*",
+  "periodo": "Ambos",
+  "classe": [
+   "Antioxidantes"
+  ],
+  "gestantes_texto": "Sim, em uso cosmético habitual*",
+  "vegano_texto": "Sim (origem vegetal)*",
+  "inci": "Theobroma Cacao (Cocoa) Seed Extract",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
+  "n": 0
+ },
+ {
+  "id": "cafe-coffea-arabica",
+  "nome": "Extrato de Café (Coffea arabica)",
+  "mecanismo": "Extrato do grão de café (Coffea arabica), rico em ácido clorogênico, ácido cafeico, taninos e outros polifenóis, além de cafeína. Tem ação antioxidante e protege as células contra danos da radiação UV e da poluição. A cafeína tem efeito descongestionante e vasoconstritor, que ajuda a reduzir inchaço, bolsas e vermelhidão. Em alguns complexos, o extrato vem combinado com succinil rutina (flavonoide que fortalece os capilares), silício orgânico com cafeína e carcinina (antioxidante que protege contra a glicação). Segundo o fabricante, o complexo acalma a pele sensível ou reativa e a pele fragilizada por peeling, laser ou cirurgia. Indicado para área dos olhos (bolsas e inchaço), cuidados diários com fotoprotetor, cremes noturnos, máscaras e séruns revitalizantes e pós-procedimento. Os polifenóis flavonoides também inibem o estresse oxidativo, a absorção e o acúmulo de gordura pelas células e estimulam a lipólise, melhorando a textura e a vitalidade da pele.",
+  "incompatibilidade": "Sem incompatibilidades relevantes. Bem tolerado. O extrato escurece e pode oxidar com luz e ar; preferir embalagem opaca.",
+  "dosagem": "3 – 8% do complexo comercial*",
+  "ph": "Varia conforme o fornecedor*",
+  "periodo": "Ambos",
+  "classe": [
+   "Antioxidantes",
+   "Calmantes",
+   "Vasoprotetores"
+  ],
+  "gestantes_texto": "Sim, sem restrição conhecida em uso cosmético*",
+  "vegano_texto": "Sim (origem vegetal)*",
+  "inci": "Coffea Arabica (Coffee) Seed Extract",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Há complexos com INCI Coffea Arabica (Coffee) Seed Extract (and) Succinyl Rutin (and) Siloxanetriol Alginate (and) Caffeine (and) Butylene Glycol (and) Decarboxy Carnosine HCl. Às vezes o ativo é descrito como derivado da casca do café, mas esse INCI indica o grão (semente).",
+  "n": 2
+ },
+ {
+  "id": "salgueiro-branco",
+  "nome": "Extrato de Casca de Salgueiro-Branco (Salix alba)",
+  "mecanismo": "Extrato da casca do salgueiro-branco, rico em salicina e outros salicilatos naturais, além de flavonoides, taninos e polifenóis. Na pele, enzimas convertem parte da salicina em ácido salicílico, por isso é chamado de \"salicílico natural\". Tem ação anti-inflamatória (reduz mediadores como TNF-α e NF-κB), calmante, antioxidante, adstringente e levemente esfoliante, ajudando a desobstruir os poros e a acalmar a pele acneica. É bem mais suave que o ácido salicílico e não equivale a ele: o efeito esfoliante do extrato isolado ainda não foi medido em estudos com pessoas.",
+  "incompatibilidade": "Sem incompatibilidades relevantes. Pessoas alérgicas a ácido acetilsalicílico (aspirina) ou a salicilatos devem evitar. Combina bem com niacinamida, zinco, centella e ácido salicílico (em fórmulas antiacne).",
+  "dosagem": "5 – 10% do extrato comercial (que costuma ter 10 a 20% de extrato diluído)*",
+  "ph": "4,0 – 6,5 (do extrato)*",
+  "periodo": "Ambos",
+  "classe": [
+   "Anti-inflamatórios",
+   "Calmantes",
+   "Antiacneicos",
+   "Esfoliantes"
+  ],
+  "gestantes_texto": "Sem estudos específicos; por conter salicilatos, usar com orientação médica*",
+  "vegano_texto": "Sim (origem vegetal)*",
+  "inci": "Salix Alba Bark Extract",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Alguns extratos (principalmente de Salix nigra, o salgueiro-negro) são padronizados com cerca de 10% de ácido salicílico natural; outros quase não têm. Os estudos com o extrato isolado são, em sua maioria, de laboratório.",
+  "n": 7
+ },
+ {
+  "id": "cupuacu",
+  "nome": "Extrato de Cupuaçu (Theobroma grandiflorum)",
+  "mecanismo": "Extrato do fruto do cupuaçu, árvore amazônica parente do cacau, rico em polifenóis e vitaminas A e C. Tem ação antioxidante: combate os radicais livres gerados pela exposição ao sol, ajuda a prevenir o estresse oxidativo e o fotoenvelhecimento (manchas e perda de firmeza) e protege o colágeno da degradação. Por isso aparece em protetores solares e produtos antienvelhecimento.",
+  "incompatibilidade": "Sem incompatibilidades relevantes com outros ativos.",
+  "dosagem": "Varia conforme o fornecedor*",
+  "ph": "4,5 – 7,0*",
+  "periodo": "Ambos",
+  "classe": [
+   "Antioxidantes"
+  ],
+  "gestantes_texto": "Sim, em uso cosmético habitual*",
+  "vegano_texto": "Sim (origem vegetal)*",
+  "inci": "Theobroma Grandiflorum Fruit Extract",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
+  "n": 2
  },
  {
   "id": "extrato-hamamelis",
@@ -1266,6 +1413,25 @@
   "n": 0
  },
  {
+  "id": "geleia-real",
+  "nome": "Geleia Real (Royal Jelly)",
+  "mecanismo": "Secreção das glândulas das abelhas operárias que alimenta a abelha-rainha. Reúne proteínas (principalmente a royalactina, MRJP1), açúcares, lipídios, vitaminas do complexo B e minerais. Seu marcador de qualidade é o ácido 10-hidróxi-2-decenoico (10-HDA), que em estudos de laboratório estimulou a produção de colágeno pelos fibroblastos. Na pele, atua principalmente como hidratante e antioxidante, com efeito revitalizante, e ajuda a reduzir o ressecamento. Os estudos clínicos de uso tópico em pessoas ainda são poucos.",
+  "incompatibilidade": "Sem incompatibilidades relevantes com outros ativos. É sensível ao calor e à oxidação, por isso entra na fase fria da formulação. Pode causar dermatite de contato em pessoas alérgicas a produtos de abelha.",
+  "dosagem": "1 – 5%* (do pó liofilizado; extratos têm faixas próprias)",
+  "ph": "5,0 – 7,0*",
+  "periodo": "Ambos",
+  "classe": [
+   "Umectantes",
+   "Antioxidantes",
+   "Regeneradores"
+  ],
+  "gestantes_texto": "Sim, em uso cosmético habitual, exceto em pessoas alérgicas a produtos apícolas*",
+  "vegano_texto": "Não (produto apícola)",
+  "inci": "Royal Jelly Extract",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. A eficácia da geleia real tópica tem poucos estudos clínicos em pessoas: a maior parte dos dados vem de laboratório.",
+  "n": 0
+ },
+ {
   "id": "glicerina",
   "nome": "Glicerina",
   "mecanismo": "Umectante que atrai e retém água no estrato córneo. Também ajuda a manter os lipídios da barreira em estado organizado, facilita a descamação normal e melhora a função da barreira cutânea. É um dos hidratantes mais estudados e eficazes, presente na maioria das formulações.",
@@ -1299,24 +1465,6 @@
   "inci": "Zinc Gluconate",
   "nota": "Limite regulatório: no Brasil (RDC 1.029/2026) e na União Europeia, os sais de zinco solúveis em água podem ter no máximo 1% calculado como zinco. No gluconato de zinco, isso equivale a cerca de 7% do ingrediente, acima das concentrações de uso habituais.\r\n\r\n* Os demais dados podem variar conforme o fornecedor e a formulação final.",
   "n": 3
- },
- {
-  "id": "gluconolactona",
-  "nome": "PHA (Gluconolactona)",
-  "mecanismo": "Poli-hidroxiácido (PHA) de molécula grande, que esfolia de forma suave e gradual, sem a ardência dos AHAs. É umectante, antioxidante (sequestra metais) e reforça a barreira cutânea. Indicado para peles sensíveis, com rosácea ou dermatite, e para quem está começando a usar ácidos.",
-  "incompatibilidade": "Não apresenta incompatibilidades relevantes. Por ser suave, pode ser associada a retinoides com menor risco de irritação.",
-  "dosagem": "4 – 10%*",
-  "ph": "3,5 – 4,5*",
-  "periodo": "Ambos*, com protetor solar durante o dia",
-  "classe": [
-   "Esfoliantes",
-   "Umectantes"
-  ],
-  "gestantes_texto": "Sim, em uso cosmético habitual*",
-  "vegano_texto": "Sim (obtida por fermentação da glicose)*",
-  "inci": "Gluconolactone",
-  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 9
  },
  {
   "id": "glucosideos-tensoativos",
@@ -1371,23 +1519,6 @@
   "n": 4
  },
  {
-  "id": "lauril-eter-sulfato-sodio",
-  "nome": "Sulfatos (SLS e SLES)",
-  "mecanismo": "Tensoativos aniônicos, os mais usados em sabonetes, géis de limpeza, xampus, espumas de banho e pastas de dente. Limpam com eficiência, fazem muita espuma e são baratos. São dois ingredientes diferentes, com a mesma origem (álcool graxo do coco ou do palmiste): o lauril sulfato de sódio (SLS) é uma molécula pequena que penetra no estrato córneo, se liga às proteínas e desorganiza os lipídios da barreira; é o tensoativo comum mais irritante, a ponto de a dermatologia usá-lo como irritante padrão em estudos de barreira. O lauril éter sulfato de sódio (SLES) passa por etoxilação (o \"eth\" do nome), que deixa a molécula maior e bem menos irritante; é o mais comum nos cosméticos de hoje. Os dois removem bastante lipídio da superfície: em pele seca, sensível, com dermatite ou rosácea, e em uso frequente, podem ressecar, repuxar e irritar, o SLS bem mais que o SLES. A irritação aumenta com a concentração, o tempo de contato e a frequência, e diminui muito quando vêm combinados com tensoativos suaves (cocamidopropil betaína, glucosídeos), polímeros e umectantes, por isso a posição na lista e o resto da fórmula importam mais que a simples presença do sulfato. Em pele oleosa costumam ser bem tolerados. No SLES pode se formar um contaminante, o 1,4-dioxano; as matérias-primas cosméticas são purificadas para mantê-lo em traços. Os órgãos de segurança (CIR, Comissão Europeia) consideram os dois seguros nas concentrações usadas, e não há evidência de que causem câncer. Em pastas de dente, há estudos associando o SLS a mais aftas em quem já tem tendência.",
-  "incompatibilidade": "Evitar, principalmente o SLS, em pele sensibilizada, com dermatite atópica ou rosácea, durante tratamento com ácidos ou retinoides, logo após procedimentos e na área dos olhos. São feitos para produtos com enxágue (o SLS no máximo 1% em produtos sem enxágue, segundo o CIR). Precipitam ou perdem ação com tensoativos e ativos catiônicos (como a clorexidina). Em pessoas com aftas de repetição, preferir pasta de dente sem SLS.",
-  "dosagem": "Em produtos com enxágue, em geral 5 – 15% de ativo (a matéria-prima do SLES costuma ter 27% ou 70% de ativo)*",
-  "ph": "Estável em pH 5,0 – 7,0 na fórmula final*",
-  "periodo": "Ambos",
-  "classe": [
-   "Tensoativos"
-  ],
-  "gestantes_texto": "Sim, sem restrição conhecida em uso cosmético*",
-  "vegano_texto": "Geralmente sim (de óleos vegetais), mas pode vir de fonte petroquímica*",
-  "inci": "Sodium Laureth Sulfate",
-  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. \"Sem sulfato\" não significa automaticamente mais suave: depende de quais tensoativos substituem o sulfato e em que quantidade. Para pele sensível ou com barreira comprometida, um limpador sem SLS costuma ser a escolha mais segura.",
-  "n": 4
- },
- {
   "id": "lauril-sulfato-sodio",
   "nome": "Lauril Sulfato de Sódio (Sodium Lauryl Sulfate – SLS)",
   "mecanismo": "Tensoativo aniônico forte, feito de álcool láurico (do coco ou do palmiste) e ácido sulfúrico. Limpa muito bem e faz espuma abundante, por isso aparece em sabonetes, xampus, pastas de dente e produtos de limpeza pesada. É o mais irritante dos tensoativos comuns: por ser uma molécula pequena, penetra no estrato córneo, se liga às proteínas e desorganiza os lipídios da barreira, aumentando a perda de água, o ressecamento, a vermelhidão e a coceira. É tão previsível nisso que a dermatologia usa o SLS como irritante padrão em estudos de barreira cutânea. O SLES (lauril éter sulfato) é a versão etoxilada, bem mais suave. A irritação aumenta com a concentração, o tempo de contato e a frequência de uso, e diminui quando ele vem combinado com co-tensoativos suaves (betaínas, glucosídeos), polímeros e umectantes. Em pastas de dente, há estudos associando o SLS a mais episódios de aftas em quem já tem tendência. Não há evidência de que cause câncer.",
@@ -1403,25 +1534,6 @@
   "inci": "Sodium Lauryl Sulfate",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Para pele sensível ou com barreira comprometida, um limpador sem SLS costuma ser a escolha mais segura.",
   "n": 0
- },
- {
-  "id": "lha",
-  "nome": "Ácido Capriloil Salicílico (LHA)",
-  "mecanismo": "Derivado lipofílico do ácido salicílico, com uma cadeia de ácido graxo que torna sua penetração mais lenta e superficial. Esfolia célula a célula, com menos irritação que o ácido salicílico, e age em pH próximo ao da pele. Tem ação queratolítica, comedolítica e antibacteriana, sendo indicado para acne, poros e textura.",
-  "incompatibilidade": "Segue as mesmas precauções do ácido salicílico: evitar na mesma aplicação que outros esfoliantes fortes e retinoides, e em pessoas com alergia a salicilatos.",
-  "dosagem": "0,1 – 1%*",
-  "ph": "4,5 – 5,5*",
-  "periodo": "Ambos*",
-  "classe": [
-   "Esfoliantes",
-   "Queratolíticos",
-   "Antiacneicos"
-  ],
-  "gestantes_texto": "Evitar em peelings e grandes áreas; em baixa concentração em áreas pequenas, confirmar com o médico*",
-  "vegano_texto": "Sim (sintético)*",
-  "inci": "Capryloyl Salicylic Acid",
-  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 2
  },
  {
   "id": "licopeno",
@@ -1461,6 +1573,24 @@
   "n": 8
  },
  {
+  "id": "manteiga-cacau",
+  "nome": "Manteiga de Cacau (Theobroma cacao)",
+  "mecanismo": "Gordura sólida em temperatura ambiente que derrete na temperatura da pele, formada principalmente por triglicerídeos dos ácidos esteárico, palmítico e oleico, com um pouco de polifenóis e vitamina E. É emoliente e oclusiva: forma uma camada que reduz a perda de água, amacia e protege a pele ressecada e áspera, por isso aparece em hidratantes corporais, cremes para estrias, bálsamos labiais e produtos para mãos e pés. É considerada comedogênica, por isso não é indicada para pele oleosa ou acneica no rosto.",
+  "incompatibilidade": "Sem incompatibilidades relevantes com outros ativos. Em fórmulas com muita manteiga, pode formar grânulos se o resfriamento não for controlado.",
+  "dosagem": "2 – 10%* em emulsões; até 100% em bálsamos e barras",
+  "ph": "Não se aplica (gordura)*",
+  "periodo": "Ambos",
+  "classe": [
+   "Emolientes",
+   "Oclusivos"
+  ],
+  "gestantes_texto": "Sim, em uso cosmético habitual*",
+  "vegano_texto": "Sim (origem vegetal)*",
+  "inci": "Theobroma Cacao (Cocoa) Seed Butter",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
+  "n": 0
+ },
+ {
   "id": "manteiga-karite",
   "nome": "Manteiga de Karité",
   "mecanismo": "Gordura vegetal extraída da semente do karité (árvore africana), formada principalmente por triglicerídeos. Seus ácidos graxos (palmítico, esteárico, linoleico, oleico) reforçam a barreira da pele e formam um filme que reduz a perda de água, deixando a pele macia e hidratada. A fração não gordurosa contém triterpenos (como o cinamato de lupeol), com ação anti-inflamatória, e compostos fenólicos antioxidantes. Indicada para pele seca, ressecada, sensibilizada, lábios e corpo.",
@@ -1479,6 +1609,25 @@
   "inci": "Butyrospermum Parkii Butter",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. A versão não refinada preserva mais triterpenos e antioxidantes; a refinada tem menos cheiro e cor.",
   "n": 23
+ },
+ {
+  "id": "bellis-perennis",
+  "nome": "Margarida (Bellis perennis)",
+  "mecanismo": "Extrato aquoso das flores da margarida (Bellis perennis). Rico em saponinas triterpênicas, flavonoides, antocianinas e polissacarídeos. Tem ação clareadora (reduz a produção e a transferência de melanina, com inibição apenas fraca da tirosinase, por isso é suave), antioxidante estável e calmante. Em laboratório, protegeu células da pele contra danos da radiação UVA. Indicado para manchas, tom irregular e pele opaca, inclusive em peles sensíveis, e costuma ser combinado a outros clareadores (alcaçuz, emblica).",
+  "incompatibilidade": "Sem incompatibilidades relevantes. Bem tolerado: em testes não foi irritante nem sensibilizante. Pessoas alérgicas a plantas da família das margaridas (Asteraceae, como camomila e arnica) podem reagir. Usar protetor solar durante o tratamento de manchas.",
+  "dosagem": "2 – 5%; testado até 10% sem irritação*",
+  "ph": "Varia conforme o fornecedor*",
+  "periodo": "Ambos",
+  "classe": [
+   "Despigmentantes",
+   "Antioxidantes",
+   "Calmantes"
+  ],
+  "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; usar com orientação médica*",
+  "vegano_texto": "Sim (origem vegetal)*",
+  "inci": "Bellis Perennis Flower Extract",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Os estudos publicados ainda são poucos, a maioria de laboratório e do fabricante.",
+  "n": 1
  },
  {
   "id": "mucina-caracol",
@@ -1557,6 +1706,44 @@
   "n": 3
  },
  {
+  "id": "oligopeptideo-34",
+  "nome": "Oligopeptídeo-34 (Oligopeptide-34)",
+  "mecanismo": "Peptídeo de 13 aminoácidos com ação clareadora: reduz a atividade da tirosinase e a transferência de melanossomos para os queratinócitos. Costuma vir em complexos com ouro coloidal (núcleos que carregam ácido ascórbico estabilizado, mantendo a ação antioxidante mesmo sob estresse oxidativo e radiação UV) e alfa-arbutina, que inibe a tirosinase de forma competitiva. Indicado para tom irregular, pele opaca e manchas. Segundo o fabricante de um desses complexos, um estudo com 22 voluntárias por 30 dias mostrou clareamento estatisticamente significativo das áreas com melasma, medido pelo ângulo tipológico individual (ITA).",
+  "incompatibilidade": "Por conter ácido ascórbico, é sensível a luz, ar e calor: seguir os mesmos cuidados da vitamina C. Associar a AHA, BHA ou retinoides na mesma aplicação aumenta o risco de irritação. Usar protetor solar durante o dia.",
+  "dosagem": "Conforme o fornecedor*",
+  "ph": "Conforme o fornecedor*",
+  "periodo": "Ambos*, de preferência com protetor solar pela manhã",
+  "classe": [
+   "Despigmentantes",
+   "Antioxidantes",
+   "Peptídeos"
+  ],
+  "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; usar com orientação médica*",
+  "vegano_texto": "Sim*",
+  "inci": "Oligopeptide-34",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Os dados de eficácia vêm do fabricante, sem referência publicada.",
+  "n": 0
+ },
+ {
+  "id": "bioecolia",
+  "nome": "Oligossacarídeo de Alfa-Glucana",
+  "mecanismo": "Prebiótico: um açúcar de cadeia curta, obtido a partir de maltodextrina e sacarose por via enzimática, que serve de alimento seletivo para as bactérias boas da pele (como o Staphylococcus epidermidis) e desfavorece as que causam problemas (como o Staphylococcus aureus). Assim ajuda a equilibrar a microbiota, o que contribui para uma barreira mais forte, menos sensibilidade e menos tendência a irritações, coceira e acne. Em estudo clínico no rosto, a proporção de S. epidermidis tendeu a aumentar e a de S. aureus tendeu a diminuir com o uso. Indicado para pele sensível, atópica, acneica, desequilibrada e após uso de antibióticos ou procedimentos.",
+  "incompatibilidade": "Sem incompatibilidades relevantes. Muito bem tolerado, inclusive em pele sensível e infantil. Combina bem com probióticos, pós-bióticos, niacinamida e reparadores de barreira.",
+  "dosagem": "1 – 4%*",
+  "ph": "Varia conforme o fornecedor*",
+  "periodo": "Ambos",
+  "classe": [
+   "Reparadores de barreira",
+   "Calmantes",
+   "Umectantes"
+  ],
+  "gestantes_texto": "Sim, sem restrição conhecida em uso cosmético*",
+  "vegano_texto": "Sim (obtido por biotecnologia a partir de açúcares)*",
+  "inci": "Alpha-Glucan Oligosaccharide",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Não confundir com beta-glucana, que tem ficha própria e outra ação (calmante e cicatrizante). Os estudos clínicos com desfechos de pele (acne, dermatite) ainda são poucos.",
+  "n": 11
+ },
+ {
   "id": "pantenol",
   "nome": "Pantenol (Provitamina B5)",
   "mecanismo": "Provitamina convertida na pele em ácido pantotênico (vitamina B5), componente da coenzima A, essencial para a síntese de lipídios da barreira e para a proliferação celular. Tem ação umectante, reduz a perda de água transepidérmica, acalma a pele irritada e favorece a reepitelização.",
@@ -1574,6 +1761,25 @@
   "inci": "Panthenol",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
   "n": 75
+ },
+ {
+  "id": "calcium-pca",
+  "nome": "PCA de Cálcio (Calcium PCA)",
+  "mecanismo": "Sal de cálcio do ácido L-pirrolidona carboxílico (L-PCA), obtido pela ciclização do ácido glutâmico. O PCA já existe naturalmente na pele, como parte do fator de hidratação natural (NMF), por isso o ativo também ajuda a segurar água no estrato córneo. Entrega cálcio à epiderme, onde ele funciona como mensageiro que sinaliza às células: estimula a diferenciação dos queratinócitos e a produção dos lipídios da barreira, principalmente as ceramidas. Segundo o fabricante, também inibe a MMP-1, enzima que degrada o colágeno, ajudando a preservar a firmeza e a estrutura da derme. Indicado para pele fragilizada, sensibilizada ou com barreira comprometida e para produtos de firmeza, em cremes, loções e séruns.",
+  "incompatibilidade": "Incompatível com carbômeros e acrilatos: o cálcio pode quebrar a viscosidade desses géis. Bem tolerado, sem irritação relevante descrita.",
+  "dosagem": "0,5 – 3%*",
+  "ph": "Varia conforme o fornecedor*",
+  "periodo": "Ambos",
+  "classe": [
+   "Reparadores de barreira",
+   "Firmadores",
+   "Umectantes"
+  ],
+  "gestantes_texto": "Sim, sem restrição conhecida em uso cosmético*",
+  "vegano_texto": "Sim (obtido por síntese a partir do ácido glutâmico)*",
+  "inci": "Calcium PCA",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Os dados de eficácia vêm principalmente do fabricante.",
+  "n": 0
  },
  {
   "id": "pdrn",
@@ -1596,9 +1802,29 @@
   "n": 14
  },
  {
+  "id": "ghk-cu",
+  "nome": "Peptídeo de Cobre (GHK-Cu)",
+  "mecanismo": "Tripeptídeo (glicina-histidina-lisina) ligado ao cobre, presente naturalmente no plasma e na saliva, e que diminui com a idade. Sinaliza reparação tecidual: estimula a síntese de colágeno, elastina e glicosaminoglicanos, ajuda a reorganizar a matriz extracelular e leva cobre às enzimas que fazem as ligações entre as fibras de colágeno. Tem ação antioxidante e anti-inflamatória e favorece a recuperação da barreira. Indicado para firmeza, linhas finas, textura e marcas. Também pode estimular o crescimento de pelos, por isso aparece em produtos capilares.",
+  "incompatibilidade": "Não associar na mesma fórmula ou aplicação com ácido ascórbico puro, AHA, BHA, retinoides nem antioxidantes fortes: o pH baixo e a redução do cobre desfazem o complexo. Quelantes como o EDTA retiram o cobre do peptídeo (a solução muda de azul para roxo). Combina bem com ácido hialurônico, niacinamida, ceramidas e outros peptídeos. Entra na fase fria da formulação (abaixo de 40 °C).",
+  "dosagem": "Usado em ppm: em geral 0,01 – 0,1% do peptídeo puro*; matérias-primas diluídas entram em faixas maiores, conforme o fornecedor",
+  "ph": "6,0 – 7,0* (instável em pH ácido)",
+  "periodo": "Ambos",
+  "classe": [
+   "Peptídeos",
+   "Firmadores",
+   "Regeneradores",
+   "Antioxidantes"
+  ],
+  "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; usar com orientação médica*",
+  "vegano_texto": "Sim (sintético)*",
+  "inci": "Copper Tripeptide-1",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
+  "n": 1
+ },
+ {
   "id": "peptideos",
   "nome": "Peptídeos",
-  "mecanismo": "Cadeias curtas de aminoácidos que atuam como mensageiros na pele. Os peptídeos sinalizadores estimulam os fibroblastos a produzir colágeno, elastina e outros componentes da matriz; os carreadores levam minerais como o cobre, necessários para a reparação; e os inibidores de neurotransmissores reduzem a contração muscular local, suavizando linhas de expressão. O efeito depende do peptídeo, da concentração e da capacidade de penetração. O peptídeo de cobre (Copper Tripeptide-1, GHK-Cu) é vendido também como Drone Copper: tem estudos de estímulo de colágeno, elastina e glicosaminoglicanos, de cicatrização e de ação antioxidante, e aparece em produtos para o rosto e para o couro cabeludo. Os fatores de crescimento biomiméticos, como o EGF (vendido como Drone EGF) e o IGF-1 (Drone IGF, a 1 – 3%), imitam sinais que a própria pele usa para se renovar e produzir colágeno e elastina. Como são grandes, penetram pouco na pele íntegra e rendem mais logo após procedimentos que abrem caminho. Promessas como reduzir gordura, drenar ou engrossar o cabelo com IGF tópico não têm estudos que as sustentem.",
+  "mecanismo": "Cadeias curtas de aminoácidos que atuam como mensageiros na pele. Os peptídeos sinalizadores estimulam os fibroblastos a produzir colágeno, elastina e outros componentes da matriz; os carreadores levam minerais como o cobre, necessários para a reparação; e os inibidores de neurotransmissores reduzem a contração muscular local, suavizando linhas de expressão. O efeito depende do peptídeo, da concentração e da capacidade de penetração. O peptídeo de cobre (Copper Tripeptide-1, GHK-Cu) tem estudos de estímulo de colágeno, elastina e glicosaminoglicanos, de cicatrização e de ação antioxidante, e aparece em produtos para o rosto e para o couro cabeludo. Os fatores de crescimento biomiméticos, como o EGF e o IGF-1 (este a 1 – 3%), imitam sinais que a própria pele usa para se renovar e produzir colágeno e elastina. Como são grandes, penetram pouco na pele íntegra e rendem mais logo após procedimentos que abrem caminho. Promessas como reduzir gordura, drenar ou engrossar o cabelo com IGF tópico não têm estudos que as sustentem.",
   "incompatibilidade": "Ácidos esfoliantes em alta concentração e pH baixo podem degradar a cadeia peptídica. O peptídeo de cobre (Copper Tripeptide-1) não deve ser associado a ácido ascórbico puro nem a AHA/BHA na mesma aplicação, pela interação com o cobre.",
   "dosagem": "Varia conforme o peptídeo e o fornecedor (geralmente de ppm a poucos %)*",
   "ph": "5,0 – 7,0*",
@@ -1633,9 +1859,29 @@
   "n": 0
  },
  {
+  "id": "gluconolactona",
+  "nome": "PHA (Gluconolactona)",
+  "mecanismo": "Poli-hidroxiácido (PHA) de molécula grande, que esfolia de forma suave e gradual, sem a ardência dos AHAs. É umectante, antioxidante (sequestra metais) e reforça a barreira cutânea. Indicado para peles sensíveis, com rosácea ou dermatite, e para quem está começando a usar ácidos. Também estimula a produção de colágeno, ácido hialurônico e glicosaminoglicanos, e tem ação antiacne mais suave que a dos AHAs. Em estudos, ajudou a reduzir o eritema da rosácea.",
+  "incompatibilidade": "Não apresenta incompatibilidades relevantes. Por ser suave, pode ser associada a retinoides com menor risco de irritação.",
+  "dosagem": "4 – 10%* em uso domiciliar (alguns fornecedores indicam 1 – 10%); até 30% em peelings de consultório",
+  "ph": "3,5 – 4,5*",
+  "periodo": "Ambos*, com protetor solar durante o dia",
+  "classe": [
+   "Esfoliantes",
+   "Umectantes",
+   "Antioxidantes",
+   "Antiacneicos"
+  ],
+  "gestantes_texto": "Sim, em uso cosmético habitual*",
+  "vegano_texto": "Sim (obtida por fermentação da glicose)*",
+  "inci": "Gluconolactone",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
+  "n": 9
+ },
+ {
   "id": "physalis",
   "nome": "Physalis (Physalis angulata)",
-  "mecanismo": "Extrato de Physalis angulata (camapu), planta nativa do Brasil rica em fisalinas e vitanolídeos. As versões cosméticas mais conhecidas são o Physavie® (Chemyunion, extraído com CO₂ supercrítico) e o Ecophysalis. Tem ação anti-inflamatória e calmante: reduz citocinas inflamatórias (IL-1α, TNF-α, IL-6) e mediadores como PGE2, com efeito comparado ao de corticoide em estudos do fabricante, mas sem afinar a pele. Ativa as defesas antioxidantes da própria pele, protege contra o envelhecimento causado pelo sol e pelo calor e ajuda a preservar o colágeno. Indicado para pele sensível, reativa, com intolerância a cosméticos, rosácea, pós-sol e pós-procedimentos (laser, luz pulsada).",
+  "mecanismo": "Extrato de Physalis angulata (camapu), planta nativa do Brasil rica em fisalinas e vitanolídeos. Há versões extraídas com CO₂ supercrítico. Tem ação anti-inflamatória e calmante: reduz citocinas inflamatórias (IL-1α, TNF-α, IL-6) e mediadores como PGE2, com efeito comparado ao de corticoide em estudos do fabricante, mas sem afinar a pele. Ativa as defesas antioxidantes da própria pele, protege contra o envelhecimento causado pelo sol e pelo calor e ajuda a preservar o colágeno. Indicado para pele sensível, reativa, com intolerância a cosméticos, rosácea, pós-sol e pós-procedimentos (laser, luz pulsada).",
   "incompatibilidade": "Sem incompatibilidades relevantes. Bem tolerado em pele sensível. Usar protetor solar durante tratamentos de fotoenvelhecimento.",
   "dosagem": "0,5 – 2% (estudo clínico com 0,5% do extrato supercrítico)*",
   "ph": "Varia conforme o fornecedor*",
@@ -1648,7 +1894,7 @@
   "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; usar com orientação médica*",
   "vegano_texto": "Sim (origem vegetal)*",
   "inci": "Physalis Angulata Extract",
-  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Boa parte dos estudos é do fabricante da matéria-prima. O Physavie® vem dissolvido em triglicerídeos com vitamina E (INCI: Physalis Angulata Extract, Caprylic/Capric Triglyceride, Tocopherol).",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Boa parte dos estudos é do fabricante da matéria-prima. A versão supercrítica vem dissolvida em triglicerídeos com vitamina E (INCI: Physalis Angulata Extract, Caprylic/Capric Triglyceride, Tocopherol).",
   "n": 2
  },
  {
@@ -1742,6 +1988,25 @@
   "n": 15
  },
  {
+  "id": "roma",
+  "nome": "Romã (Punica granatum)",
+  "mecanismo": "Extrato do fruto da romã, rico em taninos gálicos e elágicos (como as punicalaginas e o ácido elágico) e outros polifenóis. Os taninos dão ação adstringente e antisséptica e ajudam a regular a oleosidade da pele e do couro cabeludo, por isso o extrato é usado em produtos para acne e seborreia. Os antioxidantes ajudam a preservar a integridade da pele e a uniformizar o tom. O óleo da semente, rico em ácido punícico (ômega 5), é emoliente e antioxidante, e aparece em produtos de vitamina C e área dos olhos.",
+  "incompatibilidade": "Sem incompatibilidades relevantes com outros ativos. Taninos podem escurecer na presença de ferro e reagir com proteínas da fórmula.",
+  "dosagem": "Varia conforme o fornecedor*",
+  "ph": "4,0 – 7,0*",
+  "periodo": "Ambos",
+  "classe": [
+   "Antioxidantes",
+   "Seborreguladores",
+   "Antiacneicos"
+  ],
+  "gestantes_texto": "Sim, em uso cosmético habitual*",
+  "vegano_texto": "Sim (origem vegetal)*",
+  "inci": "Punica Granatum Fruit Extract",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
+  "n": 1
+ },
+ {
   "id": "saccharide-isomerate",
   "nome": "Saccharide Isomerate",
   "mecanismo": "Complexo de carboidratos semelhante aos açúcares naturais do estrato córneo, que se liga à queratina da pele e por isso não é removido facilmente pela água. Mantém a hidratação por longos períodos (segundo o fabricante, até 72 horas) e reforça a barreira cutânea.",
@@ -1759,24 +2024,23 @@
   "n": 3
  },
  {
-  "id": "salgueiro-branco",
-  "nome": "Extrato de Casca de Salgueiro-Branco (Salix alba)",
-  "mecanismo": "Extrato da casca do salgueiro-branco, rico em salicina e outros salicilatos naturais, além de flavonoides, taninos e polifenóis. Na pele, enzimas convertem parte da salicina em ácido salicílico, por isso é chamado de \"salicílico natural\". Tem ação anti-inflamatória (reduz mediadores como TNF-α e NF-κB), calmante, antioxidante, adstringente e levemente esfoliante, ajudando a desobstruir os poros e a acalmar a pele acneica. É bem mais suave que o ácido salicílico e não equivale a ele: o efeito esfoliante do extrato isolado ainda não foi medido em estudos com pessoas.",
-  "incompatibilidade": "Sem incompatibilidades relevantes. Pessoas alérgicas a ácido acetilsalicílico (aspirina) ou a salicilatos devem evitar. Combina bem com niacinamida, zinco, centella e ácido salicílico (em fórmulas antiacne).",
-  "dosagem": "5 – 10% do extrato comercial (que costuma ter 10 a 20% de extrato diluído)*",
-  "ph": "4,0 – 6,5 (do extrato)*",
+  "id": "silanediol-salicylate",
+  "nome": "Salicilato de Silanodiol (Silanediol Salicylate)",
+  "mecanismo": "Molécula que une o silício orgânico ao ácido salicílico. Junta as duas ações: o silício participa da organização do colágeno e da elastina e ajuda a regenerar a pele, e o salicilato tem ação anti-inflamatória, antiedema e queratolítica suave. Segundo o fabricante, atua na imunomodulação da pele e reduz citocinas ligadas à inflamação. Na prática é usado para suavizar irregularidades e uniformizar a textura, em pele com acne inflamada, vermelhidão, rosácea leve e pós-procedimento, e em produtos firmadores. Por ser ligado ao silício, é bem mais suave que o ácido salicílico livre e não funciona como esfoliante químico.",
+  "incompatibilidade": "Sem incompatibilidades relevantes descritas. Por conter salicilato, evitar em pessoas com alergia a salicilatos (inclusive ácido acetilsalicílico).",
+  "dosagem": "A partir de 1%*",
+  "ph": "Varia conforme o fornecedor*",
   "periodo": "Ambos",
   "classe": [
    "Anti-inflamatórios",
-   "Calmantes",
-   "Antiacneicos",
-   "Esfoliantes"
+   "Regeneradores",
+   "Firmadores"
   ],
-  "gestantes_texto": "Sem estudos específicos; por conter salicilatos, usar com orientação médica*",
-  "vegano_texto": "Sim (origem vegetal)*",
-  "inci": "Salix Alba Bark Extract",
-  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Alguns extratos (principalmente de Salix nigra, o salgueiro-negro) são padronizados com cerca de 10% de ácido salicílico natural; outros quase não têm. Os estudos com o extrato isolado são, em sua maioria, de laboratório.",
-  "n": 7
+  "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; por conter salicilato, confirmar com o médico*",
+  "vegano_texto": "Sim (sintético)*",
+  "inci": "Silanediol Salicylate",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Os dados de eficácia vêm principalmente do fabricante.",
+  "n": 0
  },
  {
   "id": "sangue-de-dragao",
@@ -1799,28 +2063,9 @@
   "n": 0
  },
  {
-  "id": "silanediol-salicylate",
-  "nome": "Salicilato de Silanodiol – D.S.B.C®",
-  "mecanismo": "Molécula que une o silício orgânico ao ácido salicílico (comercializada como D.S.B.C®, da Exsymol). Junta as duas ações: o silício participa da organização do colágeno e da elastina e ajuda a regenerar a pele, e o salicilato tem ação anti-inflamatória, antiedema e queratolítica suave. Segundo o fabricante, atua na imunomodulação da pele e reduz citocinas ligadas à inflamação. Na prática é usado para suavizar irregularidades e uniformizar a textura, em pele com acne inflamada, vermelhidão, rosácea leve e pós-procedimento, e em produtos firmadores. Por ser ligado ao silício, é bem mais suave que o ácido salicílico livre e não funciona como esfoliante químico.",
-  "incompatibilidade": "Sem incompatibilidades relevantes descritas. Por conter salicilato, evitar em pessoas com alergia a salicilatos (inclusive ácido acetilsalicílico).",
-  "dosagem": "A partir de 1% (faixa da Tulípia)*",
-  "ph": "Varia conforme o fornecedor*",
-  "periodo": "Ambos",
-  "classe": [
-   "Anti-inflamatórios",
-   "Regeneradores",
-   "Firmadores"
-  ],
-  "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; por conter salicilato, confirmar com o médico*",
-  "vegano_texto": "Sim (sintético)*",
-  "inci": "Silanediol Salicylate",
-  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Os dados de eficácia vêm principalmente do fabricante.",
-  "n": 0
- },
- {
   "id": "silicio-organico",
   "nome": "Silício Orgânico (Silanetriol)",
-  "mecanismo": "O silício é um elemento estrutural do tecido conjuntivo, e seus níveis na pele caem com a idade. Na forma orgânica, estimula os fibroblastos e participa da síntese e da organização do colágeno e da elastina, contribuindo para firmeza, elasticidade e hidratação. É usado em produtos firmadores, para flacidez e área dos olhos. Os dados vêm principalmente de fornecedores e de estudos pequenos. Também aparece combinado à cafeína no Cafeisilane C® (INCI: Siloxanetriol Alginate (and) Butylene Glycol (and) Caffeine), usado em produtos corporais para flacidez e celulite: segundo o fabricante, ajuda a quebrar e reduzir o acúmulo de gordura, estimula a produção de colágeno e elastina, ajuda a drenar o líquido retido e é antioxidante. Faixa de uso da Tulípia: 3 – 6% do Cafeisilane C®.",
+  "mecanismo": "O silício é um elemento estrutural do tecido conjuntivo, e seus níveis na pele caem com a idade. Na forma orgânica, estimula os fibroblastos e participa da síntese e da organização do colágeno e da elastina, contribuindo para firmeza, elasticidade e hidratação. É usado em produtos firmadores, para flacidez e área dos olhos. Os dados vêm principalmente de fornecedores e de estudos pequenos. Também aparece combinado à cafeína (INCI: Siloxanetriol Alginate (and) Butylene Glycol (and) Caffeine), usado em produtos corporais para flacidez e celulite: segundo o fabricante, ajuda a quebrar e reduzir o acúmulo de gordura, estimula a produção de colágeno e elastina, ajuda a drenar o líquido retido e é antioxidante. Nessa combinação, é usado a 3 – 6%. Também aparece combinado ao ácido hialurônico de baixo peso molecular (150 – 600 kDa) (INCI: Hyaluronic Acid (and) Silanetriol): segundo o fabricante, o silanol leva o ácido hialurônico às camadas da epiderme, estimula a expressão de cinco proteínas ligadas à hidratação e favorece a renovação da matriz epidérmica.",
   "incompatibilidade": "Não apresenta incompatibilidades relevantes com outros ativos. Em pH alcalino ou em concentração muito alta, tende a se polimerizar e perder a ação.",
   "dosagem": "Varia conforme a matéria-prima (geralmente 2 – 6% da solução comercial)*",
   "ph": "4,0 – 7,0*",
@@ -1851,6 +2096,42 @@
   "inci": "Sodium PCA",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
   "n": 3
+ },
+ {
+  "id": "spirulina",
+  "nome": "Spirulina (alga azul-verde)",
+  "mecanismo": "Microalga azul-verde rica em proteínas, ficocianina (pigmento azul com ação antioxidante), carotenoides, ácido gama-linolênico, vitaminas A, B12 e E e minerais como cálcio, ferro e fósforo. Na pele, tem ação antioxidante, combatendo os radicais livres, e é descrita como anti-inflamatória e antibacteriana. Também nutre e hidrata, sendo usada em produtos revitalizantes e antienvelhecimento.",
+  "incompatibilidade": "Sem incompatibilidades relevantes com outros ativos. A ficocianina é sensível à luz e ao calor.",
+  "dosagem": "Varia conforme o fornecedor*",
+  "ph": "4,5 – 7,0*",
+  "periodo": "Ambos",
+  "classe": [
+   "Antioxidantes",
+   "Anti-inflamatórios",
+   "Regeneradores"
+  ],
+  "gestantes_texto": "Sim, em uso cosmético habitual*",
+  "vegano_texto": "Sim (origem vegetal)*",
+  "inci": "Spirulina Platensis Extract",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
+  "n": 0
+ },
+ {
+  "id": "lauril-eter-sulfato-sodio",
+  "nome": "Sulfatos (SLS e SLES)",
+  "mecanismo": "Tensoativos aniônicos, os mais usados em sabonetes, géis de limpeza, xampus, espumas de banho e pastas de dente. Limpam com eficiência, fazem muita espuma e são baratos. São dois ingredientes diferentes, com a mesma origem (álcool graxo do coco ou do palmiste): o lauril sulfato de sódio (SLS) é uma molécula pequena que penetra no estrato córneo, se liga às proteínas e desorganiza os lipídios da barreira; é o tensoativo comum mais irritante, a ponto de a dermatologia usá-lo como irritante padrão em estudos de barreira. O lauril éter sulfato de sódio (SLES) passa por etoxilação (o \"eth\" do nome), que deixa a molécula maior e bem menos irritante; é o mais comum nos cosméticos de hoje. Os dois removem bastante lipídio da superfície: em pele seca, sensível, com dermatite ou rosácea, e em uso frequente, podem ressecar, repuxar e irritar, o SLS bem mais que o SLES. A irritação aumenta com a concentração, o tempo de contato e a frequência, e diminui muito quando vêm combinados com tensoativos suaves (cocamidopropil betaína, glucosídeos), polímeros e umectantes, por isso a posição na lista e o resto da fórmula importam mais que a simples presença do sulfato. Em pele oleosa costumam ser bem tolerados. No SLES pode se formar um contaminante, o 1,4-dioxano; as matérias-primas cosméticas são purificadas para mantê-lo em traços. Os órgãos de segurança (CIR, Comissão Europeia) consideram os dois seguros nas concentrações usadas, e não há evidência de que causem câncer. Em pastas de dente, há estudos associando o SLS a mais aftas em quem já tem tendência.",
+  "incompatibilidade": "Evitar, principalmente o SLS, em pele sensibilizada, com dermatite atópica ou rosácea, durante tratamento com ácidos ou retinoides, logo após procedimentos e na área dos olhos. São feitos para produtos com enxágue (o SLS no máximo 1% em produtos sem enxágue, segundo o CIR). Precipitam ou perdem ação com tensoativos e ativos catiônicos (como a clorexidina). Em pessoas com aftas de repetição, preferir pasta de dente sem SLS.",
+  "dosagem": "Em produtos com enxágue, em geral 5 – 15% de ativo (a matéria-prima do SLES costuma ter 27% ou 70% de ativo)*",
+  "ph": "Estável em pH 5,0 – 7,0 na fórmula final*",
+  "periodo": "Ambos",
+  "classe": [
+   "Tensoativos"
+  ],
+  "gestantes_texto": "Sim, sem restrição conhecida em uso cosmético*",
+  "vegano_texto": "Geralmente sim (de óleos vegetais), mas pode vir de fonte petroquímica*",
+  "inci": "Sodium Laureth Sulfate",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. \"Sem sulfato\" não significa automaticamente mais suave: depende de quais tensoativos substituem o sulfato e em que quantidade. Para pele sensível ou com barreira comprometida, um limpador sem SLS costuma ser a escolha mais segura.",
+  "n": 4
  },
  {
   "id": "trehalose",
