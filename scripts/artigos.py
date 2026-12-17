@@ -3,6 +3,48 @@
 
 ARTIGOS = [
     {
+        'slug': 'liberadores-de-formaldeido',
+        'titulo': 'Liberadores de formaldeído: como reconhecer no rótulo',
+        'categoria': 'Ingredientes',
+        'resumo': 'Alguns conservantes protegem a fórmula soltando pequenas quantidades de formaldeído, e o rótulo nem sempre usa essa palavra. Veja os nomes que aparecem na lista INCI e quem deve evitar.',
+        'data': '2026-12-17',
+        'data_txt': '17 dez 2026',
+        'leitura': '5 min',
+        'cor': '#6B1E2E',
+        'ativos': ['dmdm-hidantoina', 'ureia'],
+        'corpo': '''<p>Você lê a lista de ingredientes inteira e não encontra formaldeído. Ainda assim, ele pode estar na fórmula. Alguns conservantes o liberam aos poucos, e o que aparece no rótulo é o nome do conservante. Para a maioria das clientes, isso não causa problema. Para quem tem alergia a formaldeído, saber reconhecer esses nomes faz toda a diferença.</p>
+<h2>O que é um liberador de formaldeído</h2>
+<p>Todo cosmético com água precisa de um sistema que impeça o crescimento de bactérias e fungos. Os liberadores cumprem essa função: ao longo do tempo, soltam pequenas quantidades de formaldeído, que combate os micro-organismos. São eficazes e baratos, por isso foram muito usados em xampus, sabonetes, condicionadores e cremes.</p>
+<p>Isso é diferente do formol dos alisantes. No Brasil, usar formol para alisar o cabelo é proibido. Como conservante, o formaldeído é permitido em até 0,2%, ou 0,1% em produtos de higiene oral.</p>
+<h2>Os nomes que aparecem no rótulo</h2>
+<table style="width:100%;border-collapse:collapse;margin:0 0 20px;line-height:1.45">
+<thead><tr><th scope="col" style="padding:10px 12px;text-align:left;border-bottom:2px solid #6B1E2E">Nome na lista INCI</th><th scope="col" style="padding:10px 12px;text-align:left;border-bottom:2px solid #6B1E2E">Limite como conservante no Brasil</th></tr></thead>
+<tbody>
+<tr><td style="padding:10px 12px;border-bottom:1px solid rgba(107,30,46,.18);overflow-wrap:anywhere"><a href="/ativos/dmdm-hidantoina/">DMDM Hydantoin</a></td><td style="padding:10px 12px;border-bottom:1px solid rgba(107,30,46,.18)">0,6%</td></tr>
+<tr><td style="padding:10px 12px;border-bottom:1px solid rgba(107,30,46,.18);overflow-wrap:anywhere">Imidazolidinyl Urea</td><td style="padding:10px 12px;border-bottom:1px solid rgba(107,30,46,.18)">0,6%</td></tr>
+<tr><td style="padding:10px 12px;border-bottom:1px solid rgba(107,30,46,.18);overflow-wrap:anywhere">Diazolidinyl Urea</td><td style="padding:10px 12px;border-bottom:1px solid rgba(107,30,46,.18)">0,5%</td></tr>
+<tr><td style="padding:10px 12px;border-bottom:1px solid rgba(107,30,46,.18);overflow-wrap:anywhere">Sodium Hydroxymethylglycinate</td><td style="padding:10px 12px;border-bottom:1px solid rgba(107,30,46,.18)">0,5%</td></tr>
+<tr><td style="padding:10px 12px;border-bottom:1px solid rgba(107,30,46,.18);overflow-wrap:anywhere">2-Bromo-2-Nitropropane-1,3-Diol (bronopol)</td><td style="padding:10px 12px;border-bottom:1px solid rgba(107,30,46,.18)">0,1%</td></tr>
+</tbody></table>
+<p>Outro nome a conhecer é o <b>Quaternium-15</b>, proibido em cosméticos na União Europeia desde 2019. Ele ainda pode aparecer em produtos antigos ou vindos de outros mercados.</p>
+<p>Como conservantes são usados em doses baixas, procure esses nomes na parte final da lista. E não confunda: <b>Urea</b>, sozinha, é a <a href="/ativos/ureia/">ureia</a> hidratante e não libera formaldeído.</p>
+<h2>O aviso no rótulo muda conforme o país</h2>
+<p>Na União Europeia, o produto precisa trazer a frase “libera formaldeído” quando o total liberado passa de 0,001% (10 ppm). O limite anterior era de 0,05% e foi reduzido porque não protegia bem as pessoas já sensibilizadas.</p>
+<p>No Brasil, a regra da Anvisa exige o aviso “Contém formaldeído” acima de 0,05% no produto final. O texto trata do formaldeído e do paraformaldeído, sem citar os liberadores. Ou seja, <b>a falta do aviso não garante que a fórmula esteja livre deles</b>. A lista INCI continua sendo a melhor fonte.</p>
+<h2>Quem deve evitar</h2>
+<p>O formaldeído é um alérgeno de contato importante. Em quem já é sensibilizado, até a quantidade liberada pelo conservante pode causar dermatite, principalmente em produtos que ficam na pele. Evite liberadores em casos de:</p>
+<ul>
+<li>alergia a formaldeído ou a um liberador confirmada em teste de contato, já que a reação a um costuma vir junto com a reação a outros;</li>
+<li>dermatite ativa ou pele muito sensível;</li>
+<li>pós-procedimento, com a barreira comprometida.</li>
+</ul>
+<p>Na gestação, a orientação é de precaução: havendo alternativa, prefira outra fórmula.</p>
+<p>E o risco de câncer? O formaldeído é classificado como cancerígeno, com preocupação centrada na inalação em exposição ocupacional. Isso não equivale a usar um creme conservado dentro dos limites, uso que os órgãos de segurança consideram aceitável. Não há motivo para alarmar a cliente que usa o produto sem reação.</p>
+<h2>O que procurar no lugar</h2>
+<p>Muitas marcas já trocaram esses conservantes. Entre as alternativas estão <b>Phenoxyethanol</b>, <b>Potassium Sorbate</b>, <b>Sodium Benzoate</b> e <b>Ethylhexylglycerin</b>. Elas não são isentas de reação, mas não agem liberando formaldeído. Já “sem conservantes” não é sinônimo de mais seguro: uma fórmula com água e mal conservada pode se contaminar.</p>
+<div class="na-pratica"><div class="eyebrow">Na prática</div><p>Se a cliente relata alergia a formaldeído, ou dermatite que volta sem causa clara, peça fotos dos rótulos de tudo o que ela usa, incluindo xampu, sabonete e produtos de unha. Procure os nomes da tabela e suspenda os produtos suspeitos. O diagnóstico é do dermatologista, com o teste de contato. Na cabine, priorize fórmulas sem liberadores para pele sensível e pós-procedimento.</p></div>''',
+    },
+    {
         'slug': 'colageno-no-creme',
         'titulo': 'Colágeno no creme funciona? O que a fórmula entrega de verdade',
         'categoria': 'Mitos',
