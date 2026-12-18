@@ -125,7 +125,7 @@
   "vegano_texto": "Sim (de origem vegetal)*",
   "inci": "Ferulic Acid",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 13
+  "n": 14
  },
  {
   "id": "acido-fitico",
@@ -196,7 +196,7 @@
   "vegano_texto": "Sim, quando obtido por fermentação bacteriana*",
   "inci": "Sodium Hyaluronate",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 152
+  "n": 153
  },
  {
   "id": "acido-kojico",
@@ -214,7 +214,7 @@
   "vegano_texto": "Sim (obtido por fermentação)*",
   "inci": "Kojic Acid",
   "nota": "Limites regulatórios do ácido kójico:\r\n• União Europeia: o comitê científico (SCCS, 2022) considera seguro até 1% em produtos para rosto e mãos.\r\n• Brasil: não aparece com limite na atualização da lista de restritas de 2026 (RDC 1.029/2026); a segunda parte da lista está em consulta pública.\r\n\r\n* Os demais dados podem variar conforme o fornecedor e a formulação final.",
-  "n": 8
+  "n": 9
  },
  {
   "id": "acido-lactobionico",
@@ -306,7 +306,7 @@
   "vegano_texto": "Sim (geralmente sintético)*",
   "inci": "Mandelic Acid",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 7
+  "n": 8
  },
  {
   "id": "acido-piruvico",
@@ -342,7 +342,7 @@
   "vegano_texto": "Sim (obtido por fermentação)*",
   "inci": "Polyglutamic Acid",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 5
+  "n": 6
  },
  {
   "id": "acido-salicilico",
@@ -363,7 +363,7 @@
   "vegano_texto": "Sim (sintético)*",
   "inci": "Salicylic Acid",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 45
+  "n": 47
  },
  {
   "id": "acido-succinico",
@@ -508,7 +508,7 @@
   "vegano_texto": "Sim (obtida por biotecnologia)*",
   "inci": "Alpha-Arbutin",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 12
+  "n": 13
  },
  {
   "id": "alfa-glucana-oligossacarideo",
@@ -527,7 +527,7 @@
   "vegano_texto": "Sim*",
   "inci": "Alpha-Glucan Oligosaccharide",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 11
+  "n": 12
  },
  {
   "id": "alga-vermelha",
@@ -565,7 +565,7 @@
   "vegano_texto": "Sim (origem vegetal)*",
   "inci": "Aloe Barbadensis Leaf Juice",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Os pós concentrados (por exemplo, 200:1) entram em doses muito baixas, porque 1% do pó equivale a muito gel. Os estudos clínicos mais fortes são em cicatrização de queimaduras e feridas.",
-  "n": 12
+  "n": 13
  },
  {
   "id": "argan",
@@ -620,6 +620,24 @@
   "gestantes_texto": "Sim, em uso cosmético habitual*",
   "vegano_texto": "Sim (origem vegetal)*",
   "inci": "Schinus Terebinthifolius Leaf Extract",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
+  "n": 0
+ },
+ {
+  "id": "ashwagandha",
+  "nome": "Ashwagandha (Withania somnifera)",
+  "mecanismo": "Planta da medicina tradicional indiana, também chamada de ginseng-indiano. A raiz tem withanolídeos e compostos antioxidantes. Na pele, é usada para proteger do estresse oxidativo, acalmar e cuidar da aparência de cansaço. Em estudo clínico controlado com 56 pessoas com a pele envelhecida pelo sol, uma loção com 8% de extrato padronizado da raiz, usada por 60 dias, melhorou a hidratação, a elasticidade e a perda de água da pele em comparação com o placebo; o índice de melanina não mudou. A proteção contra a luz azul é divulgada por marcas, mas ainda tem pouca comprovação em pessoas.",
+  "incompatibilidade": "Sem incompatibilidades relevantes conhecidas em uso cosmético. Em pele sensível ou com alergia a plantas, fazer teste antes.",
+  "dosagem": "1 – 10%* para o extrato líquido (8% no estudo clínico); extratos em pó mais concentrados usam doses menores",
+  "ph": "Varia conforme a matéria-prima*",
+  "periodo": "Ambos",
+  "classe": [
+   "Antioxidantes",
+   "Calmantes"
+  ],
+  "gestantes_texto": "Sem estudos específicos em uso tópico na gestação e lactação; usar só com orientação médica*",
+  "vegano_texto": "Sim (de origem vegetal)*",
+  "inci": "Withania Somnifera Root Extract",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
   "n": 0
  },
@@ -695,7 +713,7 @@
   "vegano_texto": "Sim (de origem vegetal)*",
   "inci": "Bakuchiol",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 5
+  "n": 6
  },
  {
   "id": "bellis-perennis",
@@ -918,7 +936,7 @@
   "vegano_texto": "Sim (origem vegetal)*",
   "inci": "Chamomilla Recutita (Matricaria) Flower Extract",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 0
+  "n": 1
  },
  {
   "id": "canfora",
@@ -991,7 +1009,7 @@
   "vegano_texto": "Sim*",
   "inci": "Centella Asiatica Extract",
   "nota": "* Esses dados podem variar conforme o fornecedor e a forma cosmética do ingrediente. Por exemplo, um extrato glicólico, um extrato seco padronizado em madecassosídeo ou um ativo purificado terão especificações diferentes.",
-  "n": 45
+  "n": 46
  },
  {
   "id": "cera-de-carnauba",
@@ -1045,7 +1063,7 @@
   "vegano_texto": "Sim, na maioria (de óleo de coco)*",
   "inci": "Cocamidopropyl Betaine",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Num limpador, a combinação sulfato + cocamidopropil betaína é bem mais suave que o sulfato sozinho.",
-  "n": 10
+  "n": 13
  },
  {
   "id": "coenzima-q10",
@@ -1082,6 +1100,25 @@
   "inci": "Hydrolyzed Collagen",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. A promessa de \"repor colágeno\" no uso tópico não se sustenta: o benefício comprovado é de hidratação e textura.",
   "n": 7
+ },
+ {
+  "id": "copaiba",
+  "nome": "Copaíba (Copaifera officinalis)",
+  "mecanismo": "Óleo-resina retirado do tronco da copaibeira, árvore da Amazônia. É rico em beta-cariofileno, que se liga ao receptor CB2, envolvido no controle da inflamação da pele, e em ácidos diterpênicos. Tem ação calmante e anti-inflamatória, apoia a reparação da pele e forma um filme que a protege e amacia. Em estudo clínico controlado, um gel com 1% de óleo essencial de copaíba reduziu a área da pele com acne; em outro, um gel de silicone com copaíba melhorou a aparência de cicatrizes em 84 dias. São estudos pequenos, e boa parte das evidências vem do uso tradicional e de testes em laboratório e em animais.",
+  "incompatibilidade": "Sem incompatibilidades relevantes conhecidas com outros ativos. É solúvel em óleo e entra na fase oleosa da fórmula. Por conter terpenos, como o beta-cariofileno, que podem oxidar e causar alergia de contato, deve ser testado antes em pele sensível ou com alergia a fragrâncias e óleos essenciais. Guardar longe da luz e do calor.",
+  "dosagem": "Varia conforme a matéria-prima (os estudos usaram de 1 a 10%)*",
+  "ph": "Não se aplica ao óleo-resina (fase oleosa)*",
+  "periodo": "Ambos",
+  "classe": [
+   "Calmantes",
+   "Cicatrizantes",
+   "Filmógenos"
+  ],
+  "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; usar só com orientação médica*",
+  "vegano_texto": "Sim (de origem vegetal)*",
+  "inci": "Copaifera Officinalis Resin",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a espécie da árvore, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. As concentrações acima de 1% vêm de estudos em animais.",
+  "n": 1
  },
  {
   "id": "cristais-de-quartzo",
@@ -1338,7 +1375,7 @@
   "vegano_texto": "Sim, nas versões vegetais e de probióticos*",
   "inci": "(varia conforme a origem)",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Muitos produtos chamam de \"exossomos\" lisados ou extratos fermentados de plantas e probióticos; a maior parte dos estudos foi feita em laboratório ou em animais.",
-  "n": 3
+  "n": 4
  },
  {
   "id": "ext-glic-aveia",
@@ -1467,6 +1504,23 @@
   "n": 0
  },
  {
+  "id": "gaba",
+  "nome": "GABA (Ácido Gama-Aminobutírico)",
+  "mecanismo": "Aminoácido que o corpo produz naturalmente e que atua como mensageiro calmante do sistema nervoso; também há receptores de GABA em células da pele. Em laboratório, estimulou a migração de fibroblastos, reduziu a enzima que degrada o colágeno (MMP-1) após radiação UVB e aumentou proteínas ligadas à hidratação e à barreira (filagrina e aquaporina 3). Em cosméticos, é usado para suavizar a aparência de linhas de expressão e melhorar a hidratação. O efeito de relaxar a musculatura (\"tipo botox\") é divulgado por fornecedores, mas não está bem comprovado em uso tópico, e o GABA não substitui a toxina botulínica.",
+  "incompatibilidade": "Sem incompatibilidades relevantes conhecidas em uso cosmético. É solúvel em água e entra na fase aquosa da fórmula. Costuma ser associado a peptídeos, ácido hialurônico e bakuchiol.",
+  "dosagem": "0,05 – 0,5%* (até 1% em algumas formulações)",
+  "ph": "Estável em ampla faixa*",
+  "periodo": "Ambos",
+  "classe": [
+   "Firmadores"
+  ],
+  "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; usar só com orientação médica*",
+  "vegano_texto": "Geralmente sim (obtido por fermentação); confirmar com o fornecedor*",
+  "inci": "Aminobutyric Acid",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. A evidência do GABA tópico isolado ainda é limitada: parte dos estudos foi feita em células ou por via oral, e os testes clínicos tópicos usaram GABA junto com outros ativos.",
+  "n": 2
+ },
+ {
   "id": "geleia-real",
   "nome": "Geleia Real (Royal Jelly)",
   "mecanismo": "Secreção das glândulas das abelhas operárias que alimenta a abelha-rainha. Reúne proteínas (principalmente a royalactina, MRJP1), açúcares, lipídios, vitaminas do complexo B e minerais. Seu marcador de qualidade é o ácido 10-hidróxi-2-decenoico (10-HDA), que em estudos de laboratório estimulou a produção de colágeno pelos fibroblastos. Na pele, atua principalmente como hidratante e antioxidante, com efeito revitalizante, e ajuda a reduzir o ressecamento. Os estudos clínicos de uso tópico em pessoas ainda são poucos.",
@@ -1503,7 +1557,7 @@
   "vegano_texto": "Sim (sintético)*",
   "inci": "Copper Tripeptide-1",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 1
+  "n": 2
  },
  {
   "id": "glicerina",
@@ -1520,7 +1574,7 @@
   "vegano_texto": "Sim, quando de origem vegetal ou sintética*",
   "inci": "Glycerin",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 64
+  "n": 86
  },
  {
   "id": "gluconato-zinco",
@@ -1558,7 +1612,7 @@
   "vegano_texto": "Sim (obtida por fermentação da glicose)*",
   "inci": "Gluconolactone",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 9
+  "n": 10
  },
  {
   "id": "glucosideos-tensoativos",
@@ -1575,7 +1629,7 @@
   "vegano_texto": "Sim (açúcar e óleos vegetais)*",
   "inci": "Decyl Glucoside",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Num limpador, quando aparecem entre os primeiros ingredientes, são o tensoativo principal; em hidratantes, séruns e protetores, aparecem em pouca quantidade e com outra função.",
-  "n": 14
+  "n": 18
  },
  {
   "id": "glutationa",
@@ -1663,7 +1717,7 @@
   "vegano_texto": "Sim (sintético)*",
   "inci": "Capryloyl Salicylic Acid",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 2
+  "n": 3
  },
  {
   "id": "licopeno",
@@ -1718,7 +1772,7 @@
   "vegano_texto": "Sim (origem vegetal)*",
   "inci": "Theobroma Cacao (Cocoa) Seed Butter",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 0
+  "n": 1
  },
  {
   "id": "manteiga-karite",
@@ -1779,6 +1833,24 @@
   "n": 5
  },
  {
+  "id": "nad",
+  "nome": "NAD+ (Dinucleotídeo de Nicotinamida e Adenina)",
+  "mecanismo": "Coenzima presente em todas as células, que participa da produção de energia, do reparo do DNA e da defesa contra o estresse oxidativo. Seus níveis na pele diminuem com a idade, e a proposta do uso tópico é apoiar a energia e a renovação celular. Em laboratório, com células da pele, associações e formulações com NAD+ reduziram marcadores de envelhecimento celular. Por ser uma molécula grande e com carga, o NAD+ livre tem penetração limitada na pele íntegra; formas encapsuladas (lipossomas) são estudadas para melhorar isso. A niacinamida é precursora do NAD+ e tem muito mais estudos em uso tópico.",
+  "incompatibilidade": "Degrada em pH alcalino e com calor. Sem incompatibilidades relevantes conhecidas com outros ativos em uso cosmético. Costuma ser associado à niacinamida e a peptídeos.",
+  "dosagem": "Varia conforme o fornecedor* (ainda não há dose tópica de referência)",
+  "ph": "Mais estável em pH levemente ácido a neutro*",
+  "periodo": "Ambos",
+  "classe": [
+   "Regeneradores",
+   "Antioxidantes"
+  ],
+  "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; usar só com orientação médica*",
+  "vegano_texto": "Geralmente sim; confirmar a origem com o fornecedor*",
+  "inci": "Nicotinamide Adenine Dinucleotide",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. A evidência do NAD+ tópico ainda é inicial: a maior parte dos estudos foi feita em células, alguns com participação de empresas do setor, e parte do benefício pode vir dos outros ativos da fórmula.",
+  "n": 1
+ },
+ {
   "id": "niacinamida",
   "nome": "Niacinamida (Vitamina B3)",
   "mecanismo": "Forma amida da vitamina B3 e precursora das coenzimas NAD e NADP, envolvidas no metabolismo energético celular. Estimula a síntese de ceramidas e de proteínas da barreira (como queratina e filagrina), reduzindo a perda de água transepidérmica. Diminui a transferência de melanossomos dos melanócitos para os queratinócitos, com efeito clareador, e tem ação anti-inflamatória e seborreguladora.",
@@ -1796,7 +1868,7 @@
   "vegano_texto": "Sim (geralmente sintética)*",
   "inci": "Niacinamide",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 133
+  "n": 136
  },
  {
   "id": "oleo-aveia",
@@ -1836,6 +1908,24 @@
   "n": 0
  },
  {
+  "id": "oxyresveratrol",
+  "nome": "Oxyresveratrol",
+  "mecanismo": "Antioxidante da família do resveratrol, encontrado na amoreira (Morus alba) e no cerne da árvore asiática Artocarpus lakoocha. Ajuda a uniformizar o tom porque inibe a tirosinase, enzima que produz a melanina; em laboratório, age em concentrações muito baixas. Em estudo clínico, uma loção com 0,1% de extrato de Artocarpus lakoocha, que tem o oxyresveratrol como principal ativo, clareou a pele mais que a loção sem ativo, em 2 semanas nos braços e 3 semanas no rosto. Os estudos em pessoas são pequenos, usaram o extrato e não o oxyresveratrol isolado, e não foram feitos em melasma.",
+  "incompatibilidade": "Sem incompatibilidades relevantes conhecidas com outros ativos. Como o resveratrol, é sensível à luz e ao ar e pode escurecer e perder ação: pede embalagem que proteja da luz, e combina bem com outros antioxidantes, que ajudam a estabilizar. No cuidado com manchas, o protetor solar diário é indispensável.",
+  "dosagem": "A partir de 0,1%* (dose do extrato usado em estudo clínico)",
+  "ph": "Varia conforme a matéria-prima*",
+  "periodo": "Ambos",
+  "classe": [
+   "Despigmentantes",
+   "Antioxidantes"
+  ],
+  "gestantes_texto": "Sem estudos específicos em gestantes e lactantes; usar só com orientação médica*",
+  "vegano_texto": "Geralmente sim (de origem vegetal ou sintética)*",
+  "inci": "Hydroxyresveratrol",
+  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Existem versões nanoencapsuladas, em que a porcentagem da matéria-prima é maior que a do ativo puro.",
+  "n": 1
+ },
+ {
   "id": "pantenol",
   "nome": "Pantenol (Provitamina B5)",
   "mecanismo": "Provitamina convertida na pele em ácido pantotênico (vitamina B5), componente da coenzima A, essencial para a síntese de lipídios da barreira e para a proliferação celular. Tem ação umectante, reduz a perda de água transepidérmica, acalma a pele irritada e favorece a reepitelização.",
@@ -1852,7 +1942,7 @@
   "vegano_texto": "Sim (geralmente sintético)*",
   "inci": "Panthenol",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 75
+  "n": 77
  },
  {
   "id": "pdrn",
@@ -1872,7 +1962,7 @@
   "vegano_texto": "Depende da origem: a de salmão não é vegana; as de origem vegetal e de fermentação são*",
   "inci": "Sodium DNA",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. A eficácia do PDRN tópico ainda é debatida: as revisões científicas apontam resultados promissores, mas com estudos heterogêneos, e parte do benefício pode vir dos outros ativos da fórmula.",
-  "n": 14
+  "n": 17
  },
  {
   "id": "peptideos",
@@ -1891,7 +1981,7 @@
   "vegano_texto": "Sim, na maioria (sintéticos)*",
   "inci": "(varia conforme o peptídeo)",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 49
+  "n": 50
  },
  {
   "id": "peroxido-benzoila",
@@ -2018,7 +2108,7 @@
   "vegano_texto": "Sim (sintético)*",
   "inci": "Retinol",
   "nota": "Limites regulatórios do retinol:\r\n• União Europeia: máximo de 0,3% de equivalente de retinol em produtos para rosto e mãos e 0,05% em loções corporais (Regulamento (UE) 2024/996), com prazo de adaptação até 2027.\r\n• Brasil: a Anvisa não estabelece limite específico para retinol e seus ésteres em cosméticos; a tretinoína (ácido retinoico) é proibida em cosméticos (RDC 529/2021). A lista de substâncias restritas está em revisão (Consulta Pública 1.399/2026) e pode mudar.\r\n• Estados Unidos: a FDA não fixa limite; o painel de segurança de ingredientes cosméticos (CIR) considera retinol e palmitato de retinila seguros nas concentrações em uso, relatadas até 1% em produtos sem enxágue.\r\n\r\n* Os demais dados podem variar conforme o fornecedor e a formulação final.",
-  "n": 15
+  "n": 16
  },
  {
   "id": "roma",
@@ -2219,7 +2309,7 @@
   "vegano_texto": "Sim, quando de coco ou palma*",
   "inci": "Caprylic/Capric Triglyceride",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. É um dos emolientes mais comuns da base das fórmulas; na busca de produtos só entram aqueles em que ele aparece no começo da lista.",
-  "n": 0
+  "n": 3
  },
  {
   "id": "ureia",
@@ -2255,7 +2345,7 @@
   "vegano_texto": "Sim*",
   "inci": "Ascorbic Acid",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 34
+  "n": 36
  },
  {
   "id": "vitamina-e",
@@ -2273,7 +2363,7 @@
   "vegano_texto": "Sim (de origem vegetal ou sintética)*",
   "inci": "Tocopherol",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada.",
-  "n": 40
+  "n": 42
  },
  {
   "id": "zinco-pca",
@@ -2291,6 +2381,6 @@
   "vegano_texto": "Sim*",
   "inci": "Zinc PCA",
   "nota": "Limite regulatório: no Brasil (RDC 1.029/2026) e na União Europeia, os sais de zinco solúveis em água podem ter no máximo 1% calculado como zinco. No Zinco PCA, isso equivale a cerca de 4,9% do ingrediente, acima das concentrações de uso habituais.\r\n\r\n* Os demais dados podem variar conforme o fornecedor e a formulação final.",
-  "n": 6
+  "n": 7
  }
 ]
