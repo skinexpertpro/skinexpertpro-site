@@ -1684,23 +1684,6 @@
   "n": 4
  },
  {
-  "id": "lauril-sulfato-sodio",
-  "nome": "Lauril Sulfato de Sódio (Sodium Lauryl Sulfate – SLS)",
-  "mecanismo": "Tensoativo aniônico forte, feito de álcool láurico (do coco ou do palmiste) e ácido sulfúrico. Limpa muito bem e faz espuma abundante, por isso aparece em sabonetes, xampus, pastas de dente e produtos de limpeza pesada. É o mais irritante dos tensoativos comuns: por ser uma molécula pequena, penetra no estrato córneo, se liga às proteínas e desorganiza os lipídios da barreira, aumentando a perda de água, o ressecamento, a vermelhidão e a coceira. É tão previsível nisso que a dermatologia usa o SLS como irritante padrão em estudos de barreira cutânea. O SLES (lauril éter sulfato) é a versão etoxilada, bem mais suave. A irritação aumenta com a concentração, o tempo de contato e a frequência de uso, e diminui quando ele vem combinado com co-tensoativos suaves (betaínas, glucosídeos), polímeros e umectantes. Em pastas de dente, há estudos associando o SLS a mais episódios de aftas em quem já tem tendência. Não há evidência de que cause câncer.",
-  "incompatibilidade": "Evitar em pele seca, sensível, com dermatite atópica, rosácea, acne em tratamento com ácidos ou retinoides e logo após procedimentos. Evitar em produtos sem enxágue. Precipita com tensoativos e ativos catiônicos. Em pessoas com aftas de repetição, preferir pasta de dente sem SLS.",
-  "dosagem": "Em produtos com enxágue, em geral 1 – 15%; em produtos sem enxágue, no máximo 1% (CIR)*",
-  "ph": "Estável em pH 5,0 – 9,0*",
-  "periodo": "Ambos",
-  "classe": [
-   "Tensoativos"
-  ],
-  "gestantes_texto": "Sim, sem restrição conhecida em uso cosmético*",
-  "vegano_texto": "Geralmente sim (de óleos vegetais), mas pode vir de fonte petroquímica*",
-  "inci": "Sodium Lauryl Sulfate",
-  "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Para pele sensível ou com barreira comprometida, um limpador sem SLS costuma ser a escolha mais segura.",
-  "n": 0
- },
- {
   "id": "lha",
   "nome": "Ácido Capriloil Salicílico (LHA)",
   "mecanismo": "Derivado lipofílico do ácido salicílico, com uma cadeia de ácido graxo que torna sua penetração mais lenta e superficial. Esfolia célula a célula, com menos irritação que o ácido salicílico, e age em pH próximo ao da pele. Tem ação queratolítica, comedolítica e antibacteriana, sendo indicado para acne, poros e textura.",
@@ -1793,6 +1776,23 @@
   "inci": "Butyrospermum Parkii Butter",
   "nota": "* Esses dados podem variar conforme o fornecedor, a forma do ingrediente e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. A versão não refinada preserva mais triterpenos e antioxidantes; a refinada tem menos cheiro e cor.",
   "n": 23
+ },
+ {
+  "id": "microespiculas",
+  "nome": "Microespículas (Spicules)",
+  "mecanismo": "Agulhas microscópicas, em geral de sílica, que formam o esqueleto de esponjas de água doce ou marinhas. Com a massagem, penetram na camada mais superficial da pele e abrem microcanais temporários, que facilitam a entrada dos outros ativos da fórmula; também fazem uma esfoliação física e podem estimular a renovação. É daí que vem a sensação de picadinhas ou formigamento. O aumento da permeação está bem demonstrado em pele de porco e em animais. Em pessoas, o melhor resultado é na acne: em um estudo controlado com 181 participantes, um pó da esponja Spongilla lacustris misturado com água oxigenada a 3%, aplicado uma vez por semana e enxaguado, reduziu as lesões inflamatórias mais que o placebo em 12 semanas. Esse produto é um tratamento em estudo, diferente dos séruns e cremes cosméticos. Para rugas, poros e manchas, os estudos em pessoas são pequenos e usaram as microespículas junto com outros ativos. Não substituem o microagulhamento feito por profissional.",
+  "incompatibilidade": "Evitar na mesma noite que outros esfoliantes (AHA, BHA), retinoides e vitamina C pura em dose alta, porque a maior penetração aumenta o risco de ardor e irritação; em fórmulas que já trazem um desses ativos junto, seguir a frequência indicada pela marca. Pelo mesmo motivo, atenção ao que se aplica logo depois: preferir produtos calmantes e sem fragrância. Não usar em pele com rosácea, dermatite, feridas, acne muito inflamada ou logo após procedimentos (microagulhamento, peeling, laser). Começar com poucas aplicações por semana, não esfregar com força, evitar a área dos olhos, lavar as mãos depois e usar protetor solar durante o dia.",
+  "dosagem": "0,05 – 2%* (muitas marcas indicam em ppm: 1.000 ppm = 0,1%)",
+  "ph": "Varia conforme a fórmula*",
+  "periodo": "Noite*, com protetor solar durante o dia",
+  "classe": [
+   "Esfoliantes"
+  ],
+  "gestantes_texto": "Evitar por falta de dados de segurança e porque aumentam a absorção dos outros ativos; confirmar com o médico*",
+  "vegano_texto": "Geralmente não (vêm de esponjas, que são animais); existem versões sintéticas, confirmar com o fornecedor*",
+  "inci": "Hydrolyzed Sponge",
+  "nota": "* Esses dados podem variar conforme o fornecedor, o tamanho e a pureza das microespículas e a formulação final. Confira sempre a ficha técnica da matéria-prima utilizada. Os números dos rótulos (\"100\", \"2000\", quantidade de partículas) não são padronizados entre as marcas, e arder mais não significa funcionar melhor.",
+  "n": 4
  },
  {
   "id": "mucina-caracol",
