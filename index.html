@@ -199,6 +199,12 @@ details[open] .faq-plus{transform:rotate(45deg)}
   .cm-comp{display:none !important}
   .comp-aberta .cm-comp{display:block !important}
 }
+.video-yt{ position:relative; width:100%; aspect-ratio:16/9; border-radius:24px; overflow:hidden; background:#2A1A1D; box-shadow:0 40px 80px -40px rgba(42,26,29,.6); }
+.video-yt iframe, .video-yt-play{ position:absolute; inset:0; width:100%; height:100%; border:0; }
+.video-yt-play{ padding:0; cursor:pointer; background:#2A1A1D; }
+.video-yt-play img{ width:100%; height:100%; object-fit:cover; display:block; opacity:.92; }
+.video-yt-icone{ position:absolute; left:50%; top:50%; width:76px; height:76px; margin:-38px 0 0 -38px; border-radius:50%; display:flex; align-items:center; justify-content:center; padding-left:4px; box-sizing:border-box; background:linear-gradient(135deg,#6B1E2E,#8B2E3E); box-shadow:0 8px 30px rgba(107,30,46,.5); transition:transform .15s; }
+.video-yt-play:hover .video-yt-icone, .video-yt-play:focus-visible .video-yt-icone{ transform:scale(1.08); }
 </style>
 </head>
 <body>
@@ -286,6 +292,18 @@ details[open] .faq-plus{transform:rotate(45deg)}
 <div style="display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 600; color: #4A6A33"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>PDF enviado à cliente</div>
 </div></div>
 </div>
+</section>
+
+<section id="video" aria-label="Vídeo de apresentação" style="max-width: 1000px; margin: 0 auto; padding: 48px 24px 56px; text-align: center">
+<h2 style="margin: 0 0 8px; font-family: 'Outfit', system-ui, sans-serif; font-weight: 300; font-size: clamp(26px, 3vw, 38px); line-height: 1.15; color: #2A1A1D">Veja o Skin Expert Pro <span style="color: #6B1E2E">em ação</span></h2>
+<p style="margin: 0 auto 22px; font-size: 15px; line-height: 1.5; color: #5A4347; max-width: 560px">Em poucos minutos, um passeio pelo sistema: da anamnese ao plano de skincare da cliente.</p>
+<div class="video-yt" data-id="EbkWPyc4mgc">
+<button type="button" class="video-yt-play" aria-label="Assistir ao vídeo de apresentação do Skin Expert Pro">
+<img src="https://i.ytimg.com/vi/EbkWPyc4mgc/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+<span class="video-yt-icone" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+</button>
+</div>
+<p style="margin: 12px 0 0; font-size: 12px; color: #8A7175">O vídeo é carregado do YouTube só quando você clica para assistir.</p>
 </section>
 
 <section class="cm-esc" aria-label="Tudo em um só lugar" style="background: #FFFFFF; border-top: 1px solid #EBD8D0">
@@ -1084,6 +1102,18 @@ Declaro que fui informada sobre o procedimento de peeling químico, seus benefí
   var c=document.getElementById('cmVerComp');
   if(c)c.addEventListener('click',function(){var w=c.parentNode,a=w.classList.toggle('comp-aberta');c.setAttribute('aria-expanded',a);c.textContent=a?'Fechar comparação':'Ver comparação completa';});
 })();
+</script>
+<script>
+document.querySelectorAll('.video-yt').forEach(function(box){
+  box.querySelector('.video-yt-play').addEventListener('click', function(){
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + box.dataset.id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+    f.title = 'Vídeo de apresentação do Skin Expert Pro';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    box.innerHTML = ''; box.appendChild(f);
+  });
+});
 </script>
 </body>
 </html>
