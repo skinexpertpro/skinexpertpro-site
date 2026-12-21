@@ -3,6 +3,44 @@
 
 ARTIGOS = [
     {
+        'slug': 'gestante-na-cabine',
+        'titulo': 'Gestante na cabine: quais ativos evitar e o que usar no lugar',
+        'categoria': 'Pele sensível',
+        'resumo': 'Retinoides e hidroquinona saem da rotina na gestação, e alguns ácidos e clareadores pedem cautela. Veja o que a evidência sustenta e quais ativos usar para acne, manchas e textura.',
+        'data': '2026-12-21',
+        'data_txt': '21 dez 2026',
+        'leitura': '5 min',
+        'cor': '#A1463F',
+        'ativos': ['retinol', 'retinal', 'acido-salicilico', 'lha', 'acido-glicolico', 'acido-latico', 'acido-mandelico', 'acido-tranexamico', 'acido-kojico', 'peroxido-benzoila', 'acido-azelaico', 'niacinamida', 'zinco-pca', 'vitamina-c', 'gluconolactona', 'ceramidas', 'pantenol', 'acido-hialuronico', 'bakuchiol'],
+        'corpo': '''<p>A cliente conta que está grávida e pergunta se pode continuar com o sérum da noite. A resposta depende do ativo, da concentração e da área de aplicação. Depende também de uma limitação: quase não há estudos de cosméticos em gestantes, então boa parte das orientações é de precaução. Falta de estudo não prova que um ativo faz mal, nem garante que ele seja seguro.</p>
+<h2>O que sai da rotina</h2>
+<p><b>Retinoides.</b> <a href="/ativos/retinol/">Retinol</a>, <a href="/ativos/retinal/">retinal</a> e tretinoína devem ser suspensos. Os retinoides orais causam malformações graves. Nos tópicos, a absorção é muito baixa, e a Agência Europeia de Medicamentos considera improvável que prejudiquem o feto. Mesmo assim, contraindica os medicamentos tópicos na gestação e em quem planeja engravidar. A Academia Americana de Dermatologia inclui o retinol cosmético entre os ingredientes a evitar.</p>
+<p>Se a cliente usou retinol antes de descobrir a gravidez, não a alarme. Oriente a suspender o produto e a contar ao médico na próxima consulta.</p>
+<p><b>Hidroquinona.</b> Esse clareador, muito usado contra manchas, também deve ser suspenso. O motivo aqui é a absorção: cerca de 35% a 45% do que é aplicado na pele chega à circulação. Os dados em gestantes são poucos, por isso a recomendação é evitar.</p>
+<h2>O que pede cautela</h2>
+<ul>
+<li><b><a href="/ativos/acido-salicilico/">Ácido salicílico</a>:</b> evite peelings, grandes áreas e concentrações acima de 2%. Produtos de até 2%, em áreas pequenas, costumam ser aceitos; na dúvida, confirme com o médico. O mesmo cuidado vale para o <a href="/ativos/lha/">LHA</a>, derivado do ácido salicílico.</li>
+<li><b>Ácidos <a href="/ativos/acido-glicolico/">glicólico</a>, <a href="/ativos/acido-latico/">lático</a> e <a href="/ativos/acido-mandelico/">mandélico</a>:</b> estão liberados no uso domiciliar. Deixe os peelings para depois da gestação.</li>
+<li><b><a href="/ativos/acido-tranexamico/">Ácido tranexâmico</a> e <a href="/ativos/acido-kojico/">ácido kójico</a>:</b> evite por falta de dados de segurança no uso tópico durante a gestação.</li>
+<li><b><a href="/ativos/peroxido-benzoila/">Peróxido de benzoíla</a>:</b> a absorção é baixa, em torno de 5%, e ele é uma das opções médicas para acne na gestação. Use só com orientação do médico.</li>
+</ul>
+<h2>O que usar no lugar</h2>
+<table style="width:100%;border-collapse:collapse;margin:0 0 20px;font-size:.9em;line-height:1.45">
+<thead><tr><th scope="col" style="padding:10px 6px;text-align:left;border-bottom:2px solid #6B1E2E">Objetivo</th><th scope="col" style="padding:10px 6px;text-align:left;border-bottom:2px solid #6B1E2E">Suspender ou evitar</th><th scope="col" style="padding:10px 6px;text-align:left;border-bottom:2px solid #6B1E2E">Opções</th></tr></thead>
+<tbody>
+<tr><td style="padding:10px 6px;border-bottom:1px solid rgba(107,30,46,.18);vertical-align:top">Acne e oleosidade</td><td style="padding:10px 6px;border-bottom:1px solid rgba(107,30,46,.18);vertical-align:top">Retinoides; peeling de ácido salicílico</td><td style="padding:10px 6px;border-bottom:1px solid rgba(107,30,46,.18);vertical-align:top">Ácido azelaico, <a href="/ativos/niacinamida/">niacinamida</a>, <a href="/ativos/zinco-pca/">zinco PCA</a></td></tr>
+<tr><td style="padding:10px 6px;border-bottom:1px solid rgba(107,30,46,.18);vertical-align:top">Manchas</td><td style="padding:10px 6px;border-bottom:1px solid rgba(107,30,46,.18);vertical-align:top">Hidroquinona, ácido tranexâmico, ácido kójico</td><td style="padding:10px 6px;border-bottom:1px solid rgba(107,30,46,.18);vertical-align:top">Protetor solar, <a href="/ativos/vitamina-c/">vitamina C</a>, ácido azelaico, niacinamida</td></tr>
+<tr><td style="padding:10px 6px;border-bottom:1px solid rgba(107,30,46,.18);vertical-align:top">Textura e viço</td><td style="padding:10px 6px;border-bottom:1px solid rgba(107,30,46,.18);vertical-align:top">Retinol, retinal; peelings de AHA</td><td style="padding:10px 6px;border-bottom:1px solid rgba(107,30,46,.18);vertical-align:top"><a href="/ativos/gluconolactona/">Gluconolactona</a>, vitamina C, AHA de uso domiciliar</td></tr>
+<tr><td style="padding:10px 6px;border-bottom:1px solid rgba(107,30,46,.18);vertical-align:top">Barreira e sensibilidade</td><td style="padding:10px 6px;border-bottom:1px solid rgba(107,30,46,.18);vertical-align:top">Excesso de ácidos</td><td style="padding:10px 6px;border-bottom:1px solid rgba(107,30,46,.18);vertical-align:top"><a href="/ativos/ceramidas/">Ceramidas</a>, <a href="/ativos/pantenol/">pantenol</a>, <a href="/ativos/acido-hialuronico/">ácido hialurônico</a></td></tr>
+</tbody></table>
+<p>O <b><a href="/ativos/acido-azelaico/">ácido azelaico</a></b> é o mais versátil da lista, porque atua em acne e em manchas e é uma das opções consideradas seguras na gestação. Em cosméticos, aparece em até 10%. As versões de 15% e 20% são medicamentos e dependem de prescrição. Ardor leve no início é comum.</p>
+<p>E o <b><a href="/ativos/bakuchiol/">bakuchiol</a></b>? Ele costuma ser vendido como o “retinol da gestante”. Não é um retinoide e não há restrição conhecida, mas os dados na gestação são limitados. Trate-o como uma possibilidade a confirmar com o médico, sem prometer segurança comprovada.</p>
+<h2>Melasma: controle agora, tratamento depois</h2>
+<p>O melasma pode surgir ou piorar na gestação e tende a clarear depois do parto. A hidroquinona, um dos clareadores mais potentes, fica de fora agora. O objetivo passa a ser não deixar a mancha avançar, com protetor solar de amplo espectro, FPS 30 ou mais, reaplicado ao longo do dia. Filtros com óxido de zinco ou dióxido de titânio são boas escolhas, porque tendem a irritar menos.</p>
+<p>Se a mancha incomodar mesmo assim, vitamina C e ácido azelaico podem entrar na rotina. Combine expectativas realistas: a gestação não é o momento de buscar clareamento intenso.</p>
+<div class="na-pratica"><div class="eyebrow">Na prática</div><p>Pergunte sobre gestação, tentativa de engravidar e amamentação na anamnese e repita a pergunta a cada retorno. Peça fotos dos rótulos, suspenda retinoides e hidroquinona e monte uma rotina curta: limpeza suave, um ativo por objetivo, hidratante e protetor solar. Registre na ficha o que foi suspenso e confirme com o médico da cliente qualquer ativo que gere dúvida.</p></div>''',
+    },
+    {
         'slug': 'liberadores-de-formaldeido',
         'titulo': 'Liberadores de formaldeído: como reconhecer no rótulo',
         'categoria': 'Ingredientes',
